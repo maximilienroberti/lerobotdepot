@@ -83,6 +83,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-track-axis"><img src="media/track_axis.png" alt="avenhaus/SO-ARM100-Track-Axis" width="150"></a> | [avenhaus/SO-ARM100-Track-Axis](#catalog-track-axis) | Linear axis | SO-100 | Not listed |
 | <a href="#catalog-leslider"><img src="media/leslider.jpg" alt="pham-tuan-binh/leslider" width="150"></a> | [pham-tuan-binh/leslider](#catalog-leslider) | Linear axis | SO-101 | ≈$40, main slider hardware |
 | <a href="#catalog-so-frame"><img src="media/so-frame.jpg" alt="SO-Frame simulation render showing the SO-101 on its sliding rail" width="150"></a> | [SO-Frame](#catalog-so-frame) | Evaluation frame | SO-101 with LeSlider | ≈€208, enclosure extrusion only (excludes LeSlider) |
+| <a href="#catalog-so101-toolchanger"><img src="media/so101-toolchanger.png" alt="chaseab/so101-toolchanger" width="150"></a> | [chaseab/so101-toolchanger](#catalog-so101-toolchanger) | Tool changer + dock | SO-101 | Not listed |
 | <a href="#catalog-so-arm-screwdriver"><img src="media/so-arm_screwdriver.png" alt="jackvial/assembler0" width="150"></a> | [jackvial/assembler0](#catalog-so-arm-screwdriver) | Screwdriver + camera mount | SO-101 | Not listed |
 | <a href="#catalog-koch-screwdriver-camera-mount"><img src="media/koch_screwdriver_camera_mount.png" alt="jackvial/koch_robotic_arm_screwdriver" width="150"></a> | [jackvial/koch_robotic_arm_screwdriver](#catalog-koch-screwdriver-camera-mount) | Screwdriver + camera mount | Koch arm | Not listed |
 | <a href="#catalog-open-arms-mini"><img src="media/open-arms-mini.jpg" alt="Open Arms Mini" width="150"></a> | [Open Arms Mini](#catalog-open-arms-mini) | 7-DOF leader arm + gripper | OpenArm teleoperation; Feetech STS3215 |
@@ -823,6 +824,28 @@ The enclosure extrusion is estimated at **€208**, excluding LeSlider and all o
 _Cropped and resized from [LiveKit’s simulation render](https://github.com/livekit-examples/so-frame/blob/907bc3182236acd0b815c633fabff25bf2dac138/simulation/assets/setup.png)._
 
 [Watch LiveKit’s physical rig demo](https://github.com/livekit-examples/so-frame/blob/main/assets/real.gif).
+
+---
+
+<a id="catalog-so101-toolchanger"></a>
+
+### [chaseab/so101-toolchanger](https://github.com/chaseab/so101-toolchanger)
+
+Passive 3D printed tool changer for the SO-101 follower arm. It has a master on the wrist, a coupler on each tool and a dock on the bench, and it locks with a 45 degree wrist roll. The master replaces the stock gripper body and reuses the gripper servo. One changer (master, one coupler and one dock) is 19 printed parts (22 pieces) plus bought hardware, and the tool body is extra. The repo has the STL and STEP files for the changer, [build notes](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BUILD.md), a [bill of materials](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.md) and the [raw test logs](https://github.com/chaseab/so101-toolchanger/tree/main/data).
+
+On Nov 2 the arm ran 100 scripted pick and put-back cycles with one tool, in one run at a known dock position: 100/100. The newer FR1 fin-ray gripper is printed and built with its own dock, but there's no FR1 run log in the repo yet.
+
+The test code uses a LeRobot follower calibration file, but it isn't a LeRobot plugin.
+
+<img src="media/so101-toolchanger.png" width="500">
+
+#### Price:
+
+No full build cost listed. [BOM.csv](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.csv) has pack prices for some of the bought parts, and the SO-101 arm itself isn't included. Some links in the project BOM may be affiliate links.
+
+Hardware designs: CERN-OHL-W-2.0. Code: GPL-3.0-or-later. Docs and data: CC BY 4.0.
+
+_Image: photo by Chase Bonfiglio of the FR1 fin-ray gripper in the dock with the arm attached ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))._
 
 ---
 
