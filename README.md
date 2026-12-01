@@ -44,6 +44,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-el-robot"><img src="media/el_robot.png" alt="norma-core/ElRobot" width="150"></a> | [norma-core/ElRobot](#catalog-el-robot) | Robot arm (7 DOF) | Feetech | ≈$220 | 1 follower; project parts estimate |
 | <a href="#catalog-sam-arm"><img src="media/SAM_arm.png" alt="SAM arm" width="150"></a> | [SAM arm](#catalog-sam-arm) | Robot arm (6 DOF) | Feetech | Not verified | Leader + follower; earlier estimate unconfirmed |
 | <a href="#catalog-pingti-arm"><img src="media/PingTi-Arm.png" alt="nomorewzx/PingTi-Arm" width="150"></a> | [nomorewzx/PingTi-Arm](#catalog-pingti-arm) | Robot arm (5 DOF) | Feetech | ≈$390 | 1 SO-100 leader + 1 PingTi follower; parts estimate |
+| <a href="#catalog-star-arm-102"><img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" width="150"></a> | [Fashion Star Star Arm 102](#catalog-star-arm-102) | Robot arm (6 DOF) | Fashion Star UART | $159–$339 | 1 arm, DIY kit or assembled; power adapter extra |
 | <a href="#catalog-koch-v1-1"><img src="media/koch-v1-1.png" alt="jess-moss/koch-v1-1" width="150"></a> | [jess-moss/koch-v1-1](#catalog-koch-v1-1) | Robot arm (5 DOF) | Dynamixel | ≈$477 | 1 leader + 1 follower; BOM parts, printing/cameras extra |
 | <a href="#catalog-omx"><img src="media/omx.png" alt="robotis/omx" width="150"></a> | [robotis/omx](#catalog-omx) | Robot arm (5 DOF) | Dynamixel | $250 | 1 leader + 1 follower; motor kit, printed parts extra |
 | <a href="#catalog-nextis-aira-3d"><img src="media/nextis-aira-3d.jpg" alt="robertorobotics/Nextis-AIRA-3D" width="150"></a> | [robertorobotics/Nextis-AIRA-3D](#catalog-nextis-aira-3d) | Robot arm (6 DOF) | Damiao + Dynamixel | ≈$1,850 | 1 leader + 1 follower; parts incl. printing, camera extra |
@@ -308,6 +309,26 @@ The [project README](https://github.com/nomorewzx/PingTi-Arm) estimates **~$390 
 
 ---
 
+<a id="catalog-star-arm-102"></a>
+
+### [Fashion Star Star Arm 102](https://github.com/servodevelop/Star-Arm-102)
+
+A 6+1-DOF tabletop arm series with 420 mm of reach and [LeRobot integration](https://github.com/servodevelop/Star-Arm-102/tree/main/lerobot) for teleoperation and demonstration recording. The 102-LD moves freely by hand, the 102-HD holds its pose, and the 102-FL follower is rated for 500 g at 70% of full reach.
+
+<img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/06/102-hd-main-image-01.webp" alt="Star Arm 102-HD" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/07/102-fl-main-image-01-800x800.webp" alt="Star Arm 102-FL" width="165">
+
+_Product photos from [Fashion Star](https://fashionstar.com.hk/robot-arm/star-arm-102/). From left to right, 102-LD, 102-HD, and 102-FL._
+
+| Model | Role | Fashion Star UART servos | DIY kit | Assembled |
+| --- | --- | --- | --- | --- |
+| [102-LD](https://fashionstar.com.hk/store/product/star-arm-102-ld/) | Hand-guided leader | RA8-U01H / U02H / U03H | $159 | $199 |
+| [102-HD](https://fashionstar.com.hk/store/product/star-arm-102-hd/) | Pose-holding leader | RP8-U45H series | $259 | $280 |
+| [102-FL](https://fashionstar.com.hk/store/product/star-arm-102-fl/) | Gripper-equipped follower | RA8 and brushless RX8 | $315 | $339 |
+
+Fashion Star's listed USD prices are per arm, excluding the power adapter, shipping, and applicable import taxes. The DIY kits include printed structural parts and seven servos. Use the UC-01 interface and a 12 V power adapter sized for the specific model. Check the [hardware resources and BOMs](https://github.com/servodevelop/Star-Arm-102/tree/main/hardware) and the [upstream license scope](https://github.com/servodevelop/Star-Arm-102/blob/main/LICENSE.md) for the applicable terms.
+
+---
+
 <a id="robot-arms-dynamixel"></a>
 
 <a id="catalog-koch-v1-1"></a>
@@ -405,7 +426,7 @@ Metal-and-3D-printed robot arm with **6 DOF plus a parallel gripper**, available
 
 Power supply, clamps, leader, cameras, and computer are extra for these arm-only listings; shipping and taxes may also apply. DIY sub-kits and bundles have different inclusions.
 
-**Optional leader:** [Star Arm 102-LD](https://fashionstar.com.hk/store/product/star-arm-102-ld/) costs **$199 assembled / $159 DIY**, or [**$200 from Seeed**](https://www.seeedstudio.com/Star-Arm-102-p-6765.html); its 12 V power adapter is extra. To build it, see the [BOM and CAD/print files](https://github.com/servodevelop/Star-Arm-102/tree/main/hardware/102-ld) and [assembly guide](https://github.com/servodevelop/Star-Arm-102/blob/main/docs/diy-assembly/README.md). These files are public, but the leader's [hardware license is not yet established](https://github.com/servodevelop/Star-Arm-102/blob/main/LICENSE.md).
+**Optional leader:** [Star Arm 102-LD](#catalog-star-arm-102) costs **$199 assembled / $159 DIY**, or [**$200 from Seeed**](https://www.seeedstudio.com/Star-Arm-102-p-6765.html); its 12 V power adapter is extra. To build it, see the [BOM and CAD/print files](https://github.com/servodevelop/Star-Arm-102/tree/main/hardware/102-ld) and [assembly guide](https://github.com/servodevelop/Star-Arm-102/blob/main/docs/diy-assembly/README.md). These files are public, but the leader's [hardware license is not yet established](https://github.com/servodevelop/Star-Arm-102/blob/main/LICENSE.md).
 
 _Images: Seeed Studio's [DM](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/v1.1.png) and [RS](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/RS5_56.webp) hardware renders, reproduced unchanged from the [CERN-OHL-W-2.0 licensed project](media/rebot-b601.LICENSE.txt)._
 
