@@ -852,17 +852,15 @@ _Cropped and resized from [LiveKit’s simulation render](https://github.com/liv
 
 ### [chaseab/so101-toolchanger](https://github.com/chaseab/so101-toolchanger)
 
-Passive 3D printed tool changer for the SO-101 follower arm. It has a master on the wrist, a coupler on each tool and a dock on the bench, and it locks with a 45 degree wrist roll. The master replaces the stock gripper body and reuses the gripper servo. One changer (master, one coupler and one dock) is 19 printed parts (22 pieces) plus bought hardware, and the tool body is extra. The repo has the STL and STEP files for the changer, [build notes](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BUILD.md), a [bill of materials](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.md) and the [raw test logs](https://github.com/chaseab/so101-toolchanger/tree/main/data).
+Passive 3D printed tool changer for the SO-101 follower arm. It has a master on the wrist, a coupler on each tool and a dock on the bench, and it locks with a 45 degree wrist roll. The master replaces the stock gripper body and reuses the gripper servo. One changer (master, one coupler and one dock) is 19 printed parts (22 pieces) plus bought hardware. The repo has the STL and STEP files, [build notes](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BUILD.md), a [bill of materials](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.md) and the [raw test logs](https://github.com/chaseab/so101-toolchanger/tree/main/data).
 
-On Nov 2 the arm ran 100 scripted pick and put-back cycles with one tool, in one run at a known dock position: 100/100. The newer FR1 fin-ray gripper is printed and built with its own dock, but there's no FR1 run log in the repo yet.
-
-The test code uses a LeRobot follower calibration file, but it isn't a LeRobot plugin.
+Two gripper tools have been made for it so far: GT1, the first gripper, and FR1, a fin-ray gripper with printed TPU fingers that bend around whatever it grabs, which sits in its own dock. Every tool uses the same 3 part coupler, so making a new tool is mostly designing the tool body on top of that coupler (the coupler CAD is in the repo as build123d code). On Nov 2 the arm ran 100 scripted pick and put-back cycles with one tool: 100/100.
 
 <img src="media/so101-toolchanger.png" width="500">
 
 #### Price:
 
-No full build cost listed. [BOM.csv](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.csv) has pack prices for some of the bought parts, and the SO-101 arm itself isn't included. Some links in the project BOM may be affiliate links.
+No full build cost listed. [BOM.csv](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.csv) has pack prices for some of the bought parts, and the SO-101 arm itself isn't included.
 
 Hardware designs: CERN-OHL-W-2.0. Code: GPL-3.0-or-later. Docs and data: CC BY 4.0.
 
