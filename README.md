@@ -16,6 +16,7 @@ Welcome to **LeRobotDepot**. This repository lists open-source hardware, compone
 - [Dual-arm robots](#dual-arm-robots)
 - [Mobile manipulators](#mobile-manipulators)
 - [Legged and humanoid robots](#legged-and-humanoid-robots)
+- [Expressive robots](#expressive-robots)
 - [Grippers](#grippers)
 - [Linear axes and tools](#linear-axes-and-tools)
 - [Task objects and grip materials](#task-objects-and-grip-materials)
@@ -63,6 +64,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-open-duck-mini"><img src="media/open_duck_mini.png" alt="apirrone/Open_Duck_Mini" width="150"></a> | [apirrone/Open_Duck_Mini](#catalog-open-duck-mini) | Biped (LeRobot adapter needed) | Feetech family | ≈€398 | V2 base BOM; expression package extra |
 | <a href="#catalog-microduck"><img src="media/microduck.jpg" alt="Full-body Pollen Robotics Microduck" width="150"></a> | [Pollen Robotics Microduck](#catalog-microduck) | Biped (LeRobot support planned) | 15 motors | $399 | Complete robot; introductory pre-order |
 | <a href="#catalog-hopejr"><img src="media/hopejr.png" alt="TheRobotStudio/HOPEJr" width="150"></a> | [TheRobotStudio/HOPEJr](#catalog-hopejr) | Humanoid | Feetech family | Not listed | — |
+| <a href="#catalog-lelamp"><img src="media/lelamp.jpg" alt="Blue LeLamp prototype" width="150"></a> | [LeLamp](#catalog-lelamp) | Expressive desk lamp (5 axes) | Feetech STS3215 | ≈$311 | 1 DIY lamp; U.S. BOM including printed parts, camera extra |
 
 ### Add-ons and tools
 
@@ -663,6 +665,24 @@ _Photo: Pollen Robotics, [Microduck press kit](https://pollen-robotics.com/micro
 A project for a full body robot—currently featuring the torso and arms.
 
 <img src="media/hopejr.png" width="500">
+
+## Expressive robots
+
+<a id="catalog-lelamp"></a>
+
+### [Human Computer Lab LeLamp](https://github.com/humancomputerlab/LeLamp)
+
+LeLamp is a 3D-printable, five-axis desk robot inspired by [Apple’s ELEGNT prototype](https://machinelearning.apple.com/research/elegnt-expressive-functional-movement). It combines articulated motion with programmable LEDs and audio. The [LeLamp runtime](https://github.com/humancomputerlab/lelamp_runtime) uses LeRobot for Feetech motor control and provides its own motion recording and replay tools.
+
+<img src="media/lelamp.jpg" alt="Blue LeLamp prototype with five articulated joints" width="500">
+
+_Photo by Human Computer Lab. [Original photo](https://github.com/humancomputerlab/LeLamp/blob/4a0ef2c7fedc1ddf8a1d48dc1dedb184938f2dac/docs/assets/images/README/lelamp_irl.jpg), resized and padded on 2026-12-01 under [GPL-3.0](media/lelamp.LICENSE)._
+
+- **Build.** Five Feetech STS3215 servos, a serial servo driver, a Raspberry Pi 4, a ReSpeaker HAT, a speaker, a WS2812B LED matrix, and [3D-printed parts](https://github.com/humancomputerlab/LeLamp/tree/master/3D). Assembly requires soldering and M2/M3 hardware. The [build guide](https://github.com/humancomputerlab/LeLamp/blob/master/docs/0.%20Prerequisites.md) estimates 8–12 hours.
+- **Price.** The [project BOM](https://docs.google.com/spreadsheets/d/1C50qqSxJjCHEnh6j_Dcfx8JzyLlGobKSOYA0ePJUDVk/edit?gid=1580017414) estimates **US$310.64** for one DIY lamp, including US$30 for printed parts. A Pi Camera, tools, shipping, and taxes are outside that estimate.
+- **License.** The [hardware repository](https://github.com/humancomputerlab/LeLamp/blob/4a0ef2c7fedc1ddf8a1d48dc1dedb184938f2dac/LICENSE) is GPL-3.0 licensed.
+
+---
 
 <a id="grippers--accessories"></a>
 
