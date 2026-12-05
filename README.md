@@ -79,6 +79,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-so-100-chojins-gripper"><img src="media/so-100_chojins_gripper.png" alt="Chojins/LeRobot-S0-100-Models" width="150"></a> | [Chojins/LeRobot-S0-100-Models](#catalog-so-100-chojins-gripper) | Gripper | SO-100 | Not listed |
 | <a href="#catalog-parallel-gripper-1"><img src="media/parallel_gripper_1.png" alt="ggao50/SO101-Parallel-Gripper" width="150"></a> | [ggao50/SO101-Parallel-Gripper](#catalog-parallel-gripper-1) | Gripper + camera holder | SO-101 | Not listed |
 | <a href="#catalog-norma-core-pgripper"><img src="media/norma_core_pgripper.png" alt="norma-core/pgripper" width="150"></a> | [norma-core/pgripper](#catalog-norma-core-pgripper) | Gripper + camera holder | ElRobot; SO-10X may fit | Not listed |
+| <a href="#catalog-paraflex-gripper"><img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper" width="150"></a> | [ParaFlex Gripper](#catalog-paraflex-gripper) | Parallel gripper with flexible fingers | SO-101 | Under $20 for printed parts and M3 hardware |
 | <a href="#catalog-compliant-gripper-1"><img src="media/compliant_gripper_1.png" alt="SO-ARM Compliant Gripper" width="150"></a> | [SO-ARM Compliant Gripper](#catalog-compliant-gripper-1) | Flexible gripper | SO-101 | Not listed |
 | <a href="#catalog-compliant-gripper-2"><img src="media/compliant_gripper_2.png" alt="XLeRobot Compliant Gripper" width="150"></a> | [XLeRobot Compliant Gripper](#catalog-compliant-gripper-2) | Flexible gripper | XLeRobot | Not listed |
 | <a href="#catalog-so-arm-parallel-gripper-robonine"><img src="media/so-arm-parallel-gripper-robonine.png" alt="roboninecom/SO-ARM100-101-Parallel-Gripper" width="150"></a> | [roboninecom/SO-ARM100-101-Parallel-Gripper](#catalog-so-arm-parallel-gripper-robonine) | Parallel gripper | SO-10X | ≈$62, gripper BOM; ≈$83 full packs |
@@ -767,6 +768,20 @@ Parallel Gripper with camera holder compatible with SO-ARM.
 Made by the same team behind ElRobot, this parallel gripper with a camera holder is compatible with ElRobot and should also be compatible with other Feedtech SO-ARM models.
 
 <img src="media/norma_core_pgripper.png" width="500">
+
+---
+
+<a id="catalog-paraflex-gripper"></a>
+
+### [ParaFlex Gripper](https://github.com/FrederikHasecke/paraflex-gripper)
+
+3D-printed parallel-jaw gripper for the SO-101 with compliant TPU 95A Fin Ray fingers and a 50 mm opening at the fingertips. It reuses the stock Feetech STS3215 servo and works with LeRobot’s `so101_follower` after recalibration. The [build guide](https://github.com/FrederikHasecke/paraflex-gripper#build-it) specifies PLA or PETG for the rigid parts and four M3 × 30 mm screws with matching nuts for the fingers.
+
+The [project estimates under $20](https://github.com/FrederikHasecke/paraflex-gripper#bill-of-materials) for the printed parts and M3 hardware, assuming you already have the SO-101 and its servo.
+
+<img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper mounted on an SO-101 with its red Fin Ray fingers open" width="500">
+
+_Image adapted from the [ParaFlex demo](https://github.com/FrederikHasecke/paraflex-gripper/blob/1ab50db74763c2b00b6c58332df1f78316a91136/media/images/hero-demo.gif). Cropped and resized still, copyright 2026 ParaFlex Gripper contributors. [Apache License 2.0](media/paraflex-gripper.LICENSE.txt)._
 
 ---
 
