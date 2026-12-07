@@ -90,6 +90,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-so101-toolchanger"><img src="media/so101-toolchanger.png" alt="chaseab/so101-toolchanger" width="150"></a> | [chaseab/so101-toolchanger](#catalog-so101-toolchanger) | Tool changer + dock | SO-101 | Not listed |
 | <a href="#catalog-so-arm-screwdriver"><img src="media/so-arm_screwdriver.png" alt="jackvial/assembler0" width="150"></a> | [jackvial/assembler0](#catalog-so-arm-screwdriver) | Screwdriver + camera mount | SO-101 | Not listed |
 | <a href="#catalog-koch-screwdriver-camera-mount"><img src="media/koch_screwdriver_camera_mount.png" alt="jackvial/koch_robotic_arm_screwdriver" width="150"></a> | [jackvial/koch_robotic_arm_screwdriver](#catalog-koch-screwdriver-camera-mount) | Screwdriver + camera mount | Koch arm | Not listed |
+| <a href="#catalog-so101-umi"><img src="media/so101-umi.jpg" alt="SO-101 UMI handheld gripper" width="150"></a> | [SO-101 UMI](#catalog-so101-umi) | Handheld demonstration capture | SO-101 follower |
 | <a href="#catalog-open-arms-mini"><img src="media/open-arms-mini.jpg" alt="Open Arms Mini" width="150"></a> | [Open Arms Mini](#catalog-open-arms-mini) | 7-DOF leader arm + gripper | OpenArm teleoperation; Feetech STS3215 |
 | <a href="#catalog-cambot"><img src="media/cambot.png" alt="open-thought/cambot" width="150"></a> | [open-thought/cambot](#catalog-cambot) | Stereo camera arm (6 DOF) | ZED Mini camera | ≈€110, camera excluded |
 | <a href="#catalog-encoder-leader-arm"><img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" width="150"></a> | [Matheshwaranpitchai/open-source-leader-arm](#catalog-encoder-leader-arm) | Encoder-based leader arm (5 DOF + grip control) | SO-10X | ₹2,619 (≈$27), listed hardware; printing excluded |
@@ -970,6 +971,22 @@ Alternative to silicone rubber for increasing friction. You can add screws to av
 <img src="media/foam_tape.jpg" width="500">
 
 ## Vision and teleoperation
+
+<a id="catalog-so101-umi"></a>
+
+### [CodCodingCode/so101-umi](https://github.com/CodCodingCode/so101-umi)
+
+A 3D-printable handheld gripper for collecting demonstrations for an SO-101 follower. An overhead camera tracks ArUco tags on the handle, and a wrist camera reads jaw opening. The project supplies calibration and trajectory tools that turn recordings into SO-101 joint plans. The builder supplies the recording software and robot drivers.
+
+<img src="media/so101-umi.jpg" alt="Two CAD views of the SO-101 UMI handheld gripper showing its finger loops, wrist camera, and ArUco tags" width="500">
+
+The [setup guide and parts list](https://github.com/CodCodingCode/so101-umi/blob/c71430efd48370ddfd35c11f6e69701cffe7c98a/docs/umi-setup.md) call for a printed handle and jaws, one unpowered STS3215 as the jaw hinge (the C046 leader version is easier to move by hand), four M3 × 12 mm screws, printed tags, a wrist camera matching the follower's, and an overhead camera. The follower keeps its stock gripper.
+
+**Price:** The project does not publish a complete build price. As a parts reference, [Akizuki lists one C046 servo at ¥2,980](https://akizukidenshi.com/pdf/category/parts.pdf#page=407). That price covers the servo alone. Cameras, printed parts, tags, fasteners, the base arm, and shipping are additional.
+
+_Render: [SO-101 UMI authors](https://github.com/CodCodingCode/so101-umi/blob/c71430efd48370ddfd35c11f6e69701cffe7c98a/cad/soumi_render_tags.png), copyright 2026. Resized and padded. The gripper geometry derives from [The Robot Studio's SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100). [Apache License 2.0](media/so101-umi.LICENSE.txt)._
+
+---
 
 <a id="catalog-open-arms-mini"></a>
 
