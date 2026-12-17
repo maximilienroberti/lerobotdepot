@@ -94,7 +94,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-cambot"><img src="media/cambot.png" alt="open-thought/cambot" width="150"></a> | [open-thought/cambot](#catalog-cambot) | Stereo camera arm (6 DOF) | ZED Mini camera | ≈€110, camera excluded |
 | <a href="#catalog-encoder-leader-arm"><img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" width="150"></a> | [Matheshwaranpitchai/open-source-leader-arm](#catalog-encoder-leader-arm) | Encoder-based leader arm (5 DOF + grip control) | SO-10X | ₹2,619 (≈$27), listed hardware; printing excluded |
 | <a href="#catalog-finger-tracker"><img src="media/finger_tracker.png" alt="max-titov/finger-tracker" width="150"></a> | [max-titov/finger-tracker](#catalog-finger-tracker) | Hand tracking | HOPEJr hands | Not listed |
-| — | [Programmable USB foot pedal](#catalog-usb-foot-pedal) | Hands-free episode control | LeRobot recording; Flash ALOHA | ≈$40, Flash ALOHA BOM per unit; model unconfirmed |
+| <a href="#catalog-usb-foot-pedal"><img src="media/usb-foot-pedal.jpg" alt="Representative three-pedal PCsensor USB foot switch" width="150"></a> | [Programmable USB foot pedal](#catalog-usb-foot-pedal) | Hands-free episode control | LeRobot recording; Flash ALOHA | ≈$40, Flash ALOHA BOM per unit; model unconfirmed |
 | <a href="#catalog-task-kit"><img src="media/task_kit.png" alt="cgreer/robot-task-kit" width="150"></a> | [cgreer/robot-task-kit](#catalog-task-kit) | Manipulation task objects | Robot arm practice | Not listed |
 | <a href="#catalog-huggingface-rectangular-prism"><img src="media/huggingface_rectangular_prism.jpg" alt="Hugging Face rectangular prism" width="150"></a> | [Hugging Face rectangular prism](#catalog-huggingface-rectangular-prism) | Manipulation task object | Robot arm practice | Not listed |
 | <a href="#catalog-silicone-rubber"><img src="media/silicone_rubber.png" alt="Self-Fusing Silicone Rubber" width="150"></a> | [Self-Fusing Silicone Rubber](#catalog-silicone-rubber) | Gripper friction material | Gripper tips | Not listed |
@@ -1034,6 +1034,10 @@ Hardware that attaches to the back of your hand and fingertips that tracks 16 de
 <a id="catalog-usb-foot-pedal"></a>
 
 ### Programmable USB foot pedal
+
+<img src="media/usb-foot-pedal.jpg" alt="Representative three-pedal PCsensor USB foot switch in use" width="500">
+
+_Representative PCsensor switch used with LeRobot. The exact Flash ALOHA model remains unconfirmed. [Photo by George Igwegbe](https://github.com/gigwegbe/gigwegbe.github.io/blob/74192a82f68bda0efa7ae3ce8c2e149899353d6c/img/blogs/racing-pedals.jpg), cropped and resized under the [MIT license](media/usb-foot-pedal.LICENSE.txt)._
 
 A programmable USB HID foot switch keeps both hands on the robot or leader arms while controlling demonstration recording. A three-pedal PCsensor switch has been demonstrated with the SO-101 and LeRobot; it behaves as a keyboard and requires no changes to the recorder.
 
