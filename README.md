@@ -113,7 +113,9 @@ This **5 DOF arm** is the recommended arm to get started with LeRobot—especial
 |             Price         | US    | EU    | RMB       |
 |---------------------------|-------|-------|-----------|
 | Follower and Leader arms  | $230  | €226  | ￥1343 |
-| One Arm                   | $122  | €124  | ￥682  |
+| Follower only             | $122  | €124  | ￥682  |
+
+For the [7.4 V SO-101](https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/README.md#L77-L104), a follower uses 6 × C001 servos. The pair already includes that follower and uses **12 servos total** (7 × C001, 2 × C044 and 3 × C046).
 
 #### Accessories <a name="so-arm100-accessories"></a>
 
