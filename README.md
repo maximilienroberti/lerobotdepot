@@ -1011,8 +1011,6 @@ _Photo: [pkooij/Open Arms Mini](https://github.com/pkooij/open-arms-mini/blob/ma
 
 LeScan replaces the SO-101 Follower’s gripper with two 3D-printed parts that let the gripper servo tilt a 32 × 32 mm USB camera for 3D object reconstruction.
 
-Do not send gripper commands to the converted wrist.
-
 <img src="media/lescan.jpg" alt="CAD render of the LeScan camera holder and wrist adapter" width="500">
 
 **Price:** Not listed. With an existing arm and camera, you need [two prints](https://github.com/OctaveKNG/LeScan#two-parts-to-print), four M2 × 12 screws, four M2 nuts, four insulating spacers and a cable tie.
