@@ -92,6 +92,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-koch-screwdriver-camera-mount"><img src="media/koch_screwdriver_camera_mount.png" alt="jackvial/koch_robotic_arm_screwdriver" width="150"></a> | [jackvial/koch_robotic_arm_screwdriver](#catalog-koch-screwdriver-camera-mount) | Screwdriver + camera mount | Koch arm | Not listed |
 | <a href="#catalog-open-arms-mini"><img src="media/open-arms-mini.jpg" alt="Open Arms Mini" width="150"></a> | [Open Arms Mini](#catalog-open-arms-mini) | 7-DOF leader arm + gripper | OpenArm teleoperation; Feetech STS3215 |
 | <a href="#catalog-cambot"><img src="media/cambot.png" alt="open-thought/cambot" width="150"></a> | [open-thought/cambot](#catalog-cambot) | Stereo camera arm (6 DOF) | ZED Mini camera | ≈€110, camera excluded |
+| <a href="#catalog-lescan"><img src="media/lescan.jpg" alt="LeScan CAD render" width="150"></a> | [LeScan](#catalog-lescan) | Tilting camera wrist | SO-101 Follower | Not listed |
 | <a href="#catalog-encoder-leader-arm"><img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" width="150"></a> | [Matheshwaranpitchai/open-source-leader-arm](#catalog-encoder-leader-arm) | Encoder-based leader arm (5 DOF + grip control) | SO-10X | ₹2,619 (≈$27), listed hardware; printing excluded |
 | <a href="#catalog-finger-tracker"><img src="media/finger_tracker.png" alt="max-titov/finger-tracker" width="150"></a> | [max-titov/finger-tracker](#catalog-finger-tracker) | Hand tracking | HOPEJr hands | Not listed |
 | <a href="#catalog-usb-foot-pedal"><img src="media/usb-foot-pedal.jpg" alt="FS2020 three-pedal USB foot switch" width="150"></a> | [USB foot switch FS2020](#catalog-usb-foot-pedal) | Hands-free episode control | LeRobot recording; Flash ALOHA | ≈$37.50 per unit on Amazon |
@@ -1001,6 +1002,20 @@ _Photo: [pkooij/Open Arms Mini](https://github.com/pkooij/open-arms-mini/blob/ma
 
 #### Price:
 ~€110 (without camera)
+
+---
+
+<a id="catalog-lescan"></a>
+
+### [OctaveKNG/LeScan](https://github.com/OctaveKNG/LeScan)
+
+LeScan replaces the SO-101 Follower’s gripper with two 3D-printed parts that let the gripper servo tilt a 32 × 32 mm USB camera for 3D object reconstruction.
+
+<img src="media/lescan.jpg" alt="CAD render of the LeScan camera holder and wrist adapter" width="500">
+
+**Price:** Not listed. With an existing arm and camera, you need [two prints](https://github.com/OctaveKNG/LeScan#two-parts-to-print), four M2 × 12 screws, four M2 nuts, four insulating spacers and a cable tie.
+
+_CAD render by [OctaveKNG/LeScan](https://github.com/OctaveKNG/LeScan/blob/84b5b0b6c4dc249fb6e896ffdeb368ea85e6db4f/docs/neutre.jpg), cropped, resized and padded._
 
 ---
 
