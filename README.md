@@ -114,7 +114,7 @@ This **5 DOF arm** is the recommended arm to get started with LeRobot—especial
 |             Price         | US    | EU    | RMB       |
 |---------------------------|-------|-------|-----------|
 | Follower and Leader arms  | $230  | €226  | ￥1343 |
-| One Arm                   | $122  | €124  | ￥682  |
+| [Follower only](https://github.com/TheRobotStudio/SO-ARM100#sourcing-parts) | $122  | €124  | ￥682  |
 
 #### Accessories <a name="so-arm100-accessories"></a>
 
