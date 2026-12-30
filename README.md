@@ -627,22 +627,18 @@ The [project hardware BOM](https://github.com/timqian/bambot/blob/main/hardware/
 
 OpenAMRobot mounts two 7-DOF [OpenArm 2.0](#catalog-openarm) arms on a 350 mm lift. The arms use [Damiao motors](https://docs.openarm.dev/hardware/openarm-2.0/motor/) and the wheeled base uses two ZLTECH hub motors.
 
-<img src="media/openamrobot-2.0.jpg" alt="Front and rear views of OpenAMRobot 2.0 showing the arms, lift and mobile base" width="500">
+<img src="media/openamrobot-2.0.jpg" alt="Front and rear views of OpenAMRobot 2.0 showing the arms, lift and mobile base" width="500"><br>
+<sub>_[Front](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-front-three-quarter.png) and [rear](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-rear-three-quarter.png) renders, resized and placed side by side._</sub><br>
+<sub>© 2021–2026 OpenAMRobot (Botshare LTD) and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)</sub>
 
-The [ROS 2 Jazzy stack](https://github.com/openAMRobot/openamr-upperbody-sw) uses Nav2 for navigation and MoveIt 2 for arm motion. [Release candidate 2](https://github.com/openAMRobot/openamrobot-docs/blob/main/docs/reference/openamrobot-2/digital-twin/rc2/release.md) covers software and simulation only. The team tested the model in Gazebo and MuJoCo and checked model import in Isaac Sim.
-
-The [project team](https://github.com/maximilienroberti/lerobotdepot/issues/97) reports converting recordings to the **LeRobot dataset format**. The rc.2 release includes no dataset or trained policy.
-
-| DIY kit | [List price](https://botshare.ai/openamrobot) |
+| DIY kit | List price |
 | --- | ---: |
 | Base, lift and two OpenArm 2.0 arms | €15,100 |
 | Base and lift for your own OpenArm 2.0 arms | €7,915 |
 
-Both kits are available for pre-order. Prices exclude the battery, VAT and shipping.
+Both kits are available for [**pre-order**](https://botshare.ai/openamrobot). Prices exclude the battery, VAT and shipping.
 
 OpenAMRobot [licenses](https://github.com/openAMRobot/openamrobot-docs/blob/main/LICENSING.md) its hardware under CERN-OHL-P-2.0, software under MIT and documentation under CC BY 4.0.
-
-_[Front](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-front-three-quarter.png) and [rear](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-rear-three-quarter.png) renders © 2021–2026 OpenAMRobot (Botshare LTD) and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resized and placed side by side._
 
 ## Legged and humanoid robots
 
