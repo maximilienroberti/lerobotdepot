@@ -36,24 +36,24 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | Preview | Project | Type | Motors | Price | What it covers |
 | --- | --- | --- | --- | --- | --- |
 | <a href="#catalog-so-arm100"><img src="media/so-arm100.jpg" alt="SO-100 &amp; SO-101 Arms" width="150"></a> | [SO-100 & SO-101 Arms](#catalog-so-arm100) | Robot arm (5 DOF) | Feetech | ≈$230 | 1 leader + 1 follower; BOM parts, printing/cameras extra |
-| <a href="#catalog-so-arm102"><img src="https://raw.githubusercontent.com/roboninecom/SO-ARM-102/a62866a6d65efa4be7fd421e318ce8e649ac806a/assets/images/photos/so-arm-102-live.jpg" alt="Robonine SO-ARM 102" width="150"></a> | [Robonine SO-ARM 102](#catalog-so-arm102) | Robot arm (5 DOF) | Feetech | ≈$404 | 1 leader + 1 follower; components incl. camera, printing extra |
-| <a href="#catalog-am-arm200"><img src="media/am-arm200.jpg" alt="AM-ARM200" width="150"></a> | [liyiteng/AM-ARM200](#catalog-am-arm200) | Robot arm (6 DOF) | Feetech | ≈$388 | 1 leader + 1 follower; partial BOM, printing/cameras extra |
+| <a href="#catalog-so-arm102"><img src="https://raw.githubusercontent.com/roboninecom/SO-ARM-102/a62866a6d65efa4be7fd421e318ce8e649ac806a/assets/images/photos/so-arm-102-live.jpg" alt="Robonine SO-ARM 102" title="Photo by Robonine · CC BY 4.0" width="150"></a> | [Robonine SO-ARM 102](#catalog-so-arm102) | Robot arm (5 DOF) | Feetech | ≈$404 | 1 leader + 1 follower; components incl. camera, printing extra |
+| <a href="#catalog-am-arm200"><img src="media/am-arm200.jpg" alt="AM-ARM200" title="Banner by Li Yiteng and Wu Zhiyong · Apache-2.0" width="150"></a> | [liyiteng/AM-ARM200](#catalog-am-arm200) | Robot arm (6 DOF) | Feetech | ≈$388 | 1 leader + 1 follower; partial BOM, printing/cameras extra |
 | <a href="#catalog-moss-robot-arm"><img src="media/moss-robot-arm.png" alt="jess-moss/moss-robot-arms" width="150"></a> | [jess-moss/moss-robot-arms](#catalog-moss-robot-arm) | Robot arm (5 DOF) | Feetech | ≈$288 | 1 leader + 1 follower; project BOM estimate |
 | <a href="#catalog-so-arm107"><img src="media/so-arm107.jpg" alt="ajinkyagorad/SO-ARM107" width="150"></a> | [ajinkyagorad/SO-ARM107](#catalog-so-arm107) | Robot arm (6 DOF) | Feetech | Not listed | SO-100-based build + extra servo |
-| <a href="#catalog-so101-6dof"><img src="media/so101-6dof.jpg" alt="SO-101 6-DoF variant" width="150"></a> | [SO-101 6-DoF variant](#catalog-so101-6dof) | Robot arm (6 DOF) | Feetech | Not listed | — |
-| <a href="#catalog-so101-extended"><img src="media/so101-extended.jpg" alt="SO-101 extended arm" width="150"></a> | [SO-101 extended arm](#catalog-so101-extended) | Robot arm (5 DOF) | Feetech | Not listed | — |
+| <a href="#catalog-so101-6dof"><img src="media/so101-6dof.jpg" alt="SO-101 6-DoF variant" title="6-DoF render by rabhishek100 · Apache-2.0" width="150"></a> | [SO-101 6-DoF variant](#catalog-so101-6dof) | Robot arm (6 DOF) | Feetech | Not listed | — |
+| <a href="#catalog-so101-extended"><img src="media/so101-extended.jpg" alt="SO-101 extended arm" title="Extended-arm render by rabhishek100 · Apache-2.0" width="150"></a> | [SO-101 extended arm](#catalog-so101-extended) | Robot arm (5 DOF) | Feetech | Not listed | — |
 | <a href="#catalog-el-robot"><img src="media/el_robot.png" alt="norma-core/ElRobot" width="150"></a> | [norma-core/ElRobot](#catalog-el-robot) | Robot arm (7 DOF) | Feetech | ≈$220 | 1 follower; project parts estimate |
 | <a href="#catalog-sam-arm"><img src="media/SAM_arm.png" alt="SAM arm" width="150"></a> | [SAM arm](#catalog-sam-arm) | Robot arm (6 DOF) | Feetech | Not verified | Leader + follower; earlier estimate unconfirmed |
 | <a href="#catalog-pingti-arm"><img src="media/PingTi-Arm.png" alt="nomorewzx/PingTi-Arm" width="150"></a> | [nomorewzx/PingTi-Arm](#catalog-pingti-arm) | Robot arm (5 DOF) | Feetech | ≈$390 | 1 SO-100 leader + 1 PingTi follower; parts estimate |
-| <a href="#catalog-star-arm-102"><img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" width="150"></a> | [Fashion Star Star Arm 102](#catalog-star-arm-102) | Robot arm (6 DOF) | Fashion Star UART | $159–$339 | 1 arm, DIY kit or assembled; power adapter extra |
+| <a href="#catalog-star-arm-102"><img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" title="Star Arm 102-LD photo by Fashion Star" width="150"></a> | [Fashion Star Star Arm 102](#catalog-star-arm-102) | Robot arm (6 DOF) | Fashion Star UART | $159–$339 | 1 arm, DIY kit or assembled; power adapter extra |
 | <a href="#catalog-koch-v1-1"><img src="media/koch-v1-1.png" alt="jess-moss/koch-v1-1" width="150"></a> | [jess-moss/koch-v1-1](#catalog-koch-v1-1) | Robot arm (5 DOF) | Dynamixel | ≈$477 | 1 leader + 1 follower; BOM parts, printing/cameras extra |
 | <a href="#catalog-omx"><img src="media/omx.png" alt="robotis/omx" width="150"></a> | [robotis/omx](#catalog-omx) | Robot arm (5 DOF) | Dynamixel | $250 | 1 leader + 1 follower; motor kit, printed parts extra |
-| <a href="#catalog-nextis-aira-3d"><img src="media/nextis-aira-3d.jpg" alt="robertorobotics/Nextis-AIRA-3D" width="150"></a> | [robertorobotics/Nextis-AIRA-3D](#catalog-nextis-aira-3d) | Robot arm (6 DOF) | Damiao + Dynamixel | ≈$1,850 | 1 leader + 1 follower; parts incl. printing, camera extra |
-| <a href="#catalog-seeed-rebot"><img src="media/rebot-b601-dm.png" alt="Seeed reBot B601-DM" width="150"></a> | [Seeed reBot B601-DM](#catalog-seeed-rebot) | Robot arm (6 DOF) | Damiao | $1,499 | 1 assembled follower + gripper; PSU/leader/cameras extra |
-| <a href="#catalog-seeed-rebot"><img src="media/rebot-b601-rs.webp" alt="Seeed reBot B601-RS" width="150"></a> | [Seeed reBot B601-RS](#catalog-seeed-rebot) | Robot arm (6 DOF) | RobStride | $1,699 | 1 assembled follower + gripper; PSU/leader/cameras extra |
-| <a href="#catalog-openarm"><img src="media/openarm-2.0.jpg" alt="OpenArm 2.0 bimanual robot" width="150"></a> | [Enactic OpenArm 2.0](#catalog-openarm) | Dual-arm (7 DOF each) | Damiao | From $6,500 | Bimanual system; inclusions depend on vendor |
+| <a href="#catalog-nextis-aira-3d"><img src="media/nextis-aira-3d.jpg" alt="robertorobotics/Nextis-AIRA-3D" title="Frame from the Nextis-AIRA-3D demo by robertorobotics · Apache-2.0" width="150"></a> | [robertorobotics/Nextis-AIRA-3D](#catalog-nextis-aira-3d) | Robot arm (6 DOF) | Damiao + Dynamixel | ≈$1,850 | 1 leader + 1 follower; parts incl. printing, camera extra |
+| <a href="#catalog-seeed-rebot"><img src="media/rebot-b601-dm.png" alt="Seeed reBot B601-DM" title="B601-DM render by Seeed Studio · CERN-OHL-W-2.0" width="150"></a> | [Seeed reBot B601-DM](#catalog-seeed-rebot) | Robot arm (6 DOF) | Damiao | $1,499 | 1 assembled follower + gripper; PSU/leader/cameras extra |
+| <a href="#catalog-seeed-rebot"><img src="media/rebot-b601-rs.webp" alt="Seeed reBot B601-RS" title="B601-RS render by Seeed Studio · CERN-OHL-W-2.0" width="150"></a> | [Seeed reBot B601-RS](#catalog-seeed-rebot) | Robot arm (6 DOF) | RobStride | $1,699 | 1 assembled follower + gripper; PSU/leader/cameras extra |
+| <a href="#catalog-openarm"><img src="media/openarm-2.0.jpg" alt="OpenArm 2.0 bimanual robot" title="OpenArm 2.0 graphic by Enactic · Apache-2.0" width="150"></a> | [Enactic OpenArm 2.0](#catalog-openarm) | Dual-arm (7 DOF each) | Damiao | From $6,500 | Bimanual system; inclusions depend on vendor |
 | <a href="#catalog-ab-so-bot"><img src="media/ab-so-bot.png" alt="Mr-C4T/AB-SO-BOT" width="150"></a> | [Mr-C4T/AB-SO-BOT](#catalog-ab-so-bot) | Dual-arm (5 DOF each) | Feetech | Not listed | — |
-| <a href="#catalog-dual-scorpion"><img src="media/dual-scorpion.jpg" alt="Dual Scorpion" width="150"></a> | [Dual Scorpion](#catalog-dual-scorpion) | Dual-arm (7 DOF each) | Feetech | ≈$637 | 2 leaders + 2 followers; project estimate, cameras extra |
+| <a href="#catalog-dual-scorpion"><img src="media/dual-scorpion.jpg" alt="Dual Scorpion" title="Screenshots from the Dual Scorpion project video" width="150"></a> | [Dual Scorpion](#catalog-dual-scorpion) | Dual-arm (7 DOF each) | Feetech | ≈$637 | 2 leaders + 2 followers; project estimate, cameras extra |
 | <a href="#catalog-aloha-2"><img src="media/aloha-2.png" alt="ALOHA 2" width="150"></a> | [ALOHA 2](#catalog-aloha-2) | Dual-arm (6 DOF each) | Dynamixel | Not verified | 2 leaders + 2 followers; retail kit discontinued |
 | <a href="#catalog-lekiwi"><img src="media/LeKiwi.png" alt="SIGRobotics-UIUC/LeKiwi" width="150"></a> | [LeKiwi (Feetech)](#catalog-lekiwi) | Mobile arm (5 DOF) | Feetech | ≈$482 | 12 V base + 1 follower + 1 leader; printing extra |
 | <a href="#catalog-dynamixellekiwi"><img src="media/DynamixelLeKiwi.png" alt="SIGRobotics-UIUC/LeKiwi" width="150"></a> | [LeKiwi (Dynamixel)](#catalog-dynamixellekiwi) | Mobile arm (5 DOF) | Dynamixel | Not listed | — |
@@ -61,10 +61,11 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-alohamini"><img src="media/AlohaMini.png" alt="liyiteng/AlohaMini" width="150"></a> | [liyiteng/AlohaMini](#catalog-alohamini) | Mobile dual-arm (5 DOF each) | Feetech | ≈$600 | AlohaMini1 robot parts; leaders/printing extra |
 | <a href="#catalog-xlerobot"><img src="media/xlerobot.png" alt="Vector-Wangel/XLeRobot" width="150"></a> | [Vector-Wangel/XLeRobot](#catalog-xlerobot) | Mobile dual-arm (5 DOF each) | Feetech | ≈$660 | Robot parts; leaders/printing/laptop extra |
 | <a href="#catalog-bambot"><img src="media/bambot.png" alt="timqian/bambot" width="150"></a> | [timqian/bambot](#catalog-bambot) | Mobile dual-arm (5 DOF each) | Feetech | ≈$300 | Robot parts; leaders/power bank/compute/printing extra |
+| <a href="#catalog-openamrobot"><img src="media/openamrobot-2.0.jpg" alt="OpenAMRobot 2.0" title="Renders © 2021–2026 OpenAMRobot (Botshare LTD) and contributors · CC BY 4.0" width="150"></a> | [OpenAMRobot 2.0](#catalog-openamrobot) | Mobile dual-arm (7 DOF each) | Damiao + ZLTECH | €15,100 | DIY kit with base, lift and both arms (pre-order, battery extra) |
 | <a href="#catalog-open-duck-mini"><img src="media/open_duck_mini.png" alt="apirrone/Open_Duck_Mini" width="150"></a> | [apirrone/Open_Duck_Mini](#catalog-open-duck-mini) | Biped (LeRobot adapter needed) | Feetech family | ≈€398 | V2 base BOM; expression package extra |
-| <a href="#catalog-microduck"><img src="media/microduck.jpg" alt="Full-body Pollen Robotics Microduck" width="150"></a> | [Pollen Robotics Microduck](#catalog-microduck) | Biped (LeRobot support planned) | 15 motors | $399 | Complete robot; introductory pre-order |
+| <a href="#catalog-microduck"><img src="media/microduck.jpg" alt="Full-body Pollen Robotics Microduck" title="Photo by Pollen Robotics" width="150"></a> | [Pollen Robotics Microduck](#catalog-microduck) | Biped (LeRobot support planned) | 15 motors | $399 | Complete robot; introductory pre-order |
 | <a href="#catalog-hopejr"><img src="media/hopejr.png" alt="TheRobotStudio/HOPEJr" width="150"></a> | [TheRobotStudio/HOPEJr](#catalog-hopejr) | Humanoid | Feetech family | Not listed | — |
-| <a href="#catalog-lelamp"><img src="media/lelamp.jpg" alt="Blue LeLamp prototype" width="150"></a> | [LeLamp](#catalog-lelamp) | Expressive desk lamp (5 axes) | Feetech STS3215 | ≈$311 | 1 DIY lamp; U.S. BOM including printed parts, camera extra |
+| <a href="#catalog-lelamp"><img src="media/lelamp.jpg" alt="Blue LeLamp prototype" title="Photo by Human Computer Lab · GPL-3.0" width="150"></a> | [LeLamp](#catalog-lelamp) | Expressive desk lamp (5 axes) | Feetech STS3215 | ≈$311 | 1 DIY lamp; U.S. BOM including printed parts, camera extra |
 
 ### Add-ons and tools
 
@@ -72,30 +73,30 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 
 | Preview | Project | What it adds | Fits / use | Listed price / scope |
 | --- | --- | --- | --- | --- |
-| <a href="#catalog-grip4so101"><img src="media/grip4so101.jpg" alt="Grip4SO101" width="150"></a> | [Grip4SO101](#catalog-grip4so101) | Modular gripper | SO-101 | ≈$90–$100, gripper hardware estimate |
-| <a href="#catalog-so-arm101-suction-mount"><img src="media/so-arm101-suction-mount.jpg" alt="SO-ARM101 suction cup and printed mount" width="150"></a> | [SO-ARM101 Suction Mount](#catalog-so-arm101-suction-mount) | Vacuum end effector | SO-101 | From US$18.95, reference listing |
+| <a href="#catalog-grip4so101"><img src="media/grip4so101.jpg" alt="Grip4SO101" title="Gripper illustration by Xiujin Liu · MIT" width="150"></a> | [Grip4SO101](#catalog-grip4so101) | Modular gripper | SO-101 | ≈$90–$100, gripper hardware estimate |
+| <a href="#catalog-so-arm101-suction-mount"><img src="media/so-arm101-suction-mount.jpg" alt="SO-ARM101 suction cup and printed mount" title="Image by mnaskret · Apache-2.0" width="150"></a> | [SO-ARM101 Suction Mount](#catalog-so-arm101-suction-mount) | Vacuum end effector | SO-101 | From US$18.95, reference listing |
 | <a href="#catalog-pincopen"><img src="media/PincOpen.png" alt="pollen-robotics/PincOpen" width="150"></a> | [pollen-robotics/PincOpen](#catalog-pincopen) | Gripper | SO-100 | ≈€25, gripper |
 | <a href="#catalog-so-arm-symmetrical-gripper"><img src="media/so-arm_symmetrical_gripper.png" alt="SiegeLord/Symmetrical Gripper" width="150"></a> | [SiegeLord/Symmetrical Gripper](#catalog-so-arm-symmetrical-gripper) | Gripper | SO-10X family | Not listed |
 | <a href="#catalog-so-100-chojins-gripper"><img src="media/so-100_chojins_gripper.png" alt="Chojins/LeRobot-S0-100-Models" width="150"></a> | [Chojins/LeRobot-S0-100-Models](#catalog-so-100-chojins-gripper) | Gripper | SO-100 | Not listed |
 | <a href="#catalog-parallel-gripper-1"><img src="media/parallel_gripper_1.png" alt="ggao50/SO101-Parallel-Gripper" width="150"></a> | [ggao50/SO101-Parallel-Gripper](#catalog-parallel-gripper-1) | Gripper + camera holder | SO-101 | Not listed |
 | <a href="#catalog-norma-core-pgripper"><img src="media/norma_core_pgripper.png" alt="norma-core/pgripper" width="150"></a> | [norma-core/pgripper](#catalog-norma-core-pgripper) | Gripper + camera holder | ElRobot; SO-10X may fit | Not listed |
-| <a href="#catalog-paraflex-gripper"><img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper" width="150"></a> | [ParaFlex Gripper](#catalog-paraflex-gripper) | Parallel gripper with flexible fingers | SO-101 | Under $20 for printed parts and M3 hardware |
+| <a href="#catalog-paraflex-gripper"><img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper" title="Demo still © 2026 ParaFlex Gripper contributors · Apache-2.0" width="150"></a> | [ParaFlex Gripper](#catalog-paraflex-gripper) | Parallel gripper with flexible fingers | SO-101 | Under $20 for printed parts and M3 hardware |
 | <a href="#catalog-compliant-gripper-1"><img src="media/compliant_gripper_1.png" alt="SO-ARM Compliant Gripper" width="150"></a> | [SO-ARM Compliant Gripper](#catalog-compliant-gripper-1) | Flexible gripper | SO-101 | Not listed |
 | <a href="#catalog-compliant-gripper-2"><img src="media/compliant_gripper_2.png" alt="XLeRobot Compliant Gripper" width="150"></a> | [XLeRobot Compliant Gripper](#catalog-compliant-gripper-2) | Flexible gripper | XLeRobot | Not listed |
 | <a href="#catalog-so-arm-parallel-gripper-robonine"><img src="media/so-arm-parallel-gripper-robonine.png" alt="roboninecom/SO-ARM100-101-Parallel-Gripper" width="150"></a> | [roboninecom/SO-ARM100-101-Parallel-Gripper](#catalog-so-arm-parallel-gripper-robonine) | Parallel gripper | SO-10X | ≈$62, gripper BOM; ≈$83 full packs |
-| <a href="#catalog-leflexitac"><img src="media/leflexitac.jpg" alt="TNA001-AI/lerobot_tactile" width="150"></a> | [TNA001-AI/lerobot_tactile](#catalog-leflexitac) | Tactile gripper | SO-10X | ≈$44, tactile add-on |
+| <a href="#catalog-leflexitac"><img src="media/leflexitac.jpg" alt="TNA001-AI/lerobot_tactile" title="Image from the LeFlexiTac project" width="150"></a> | [TNA001-AI/lerobot_tactile](#catalog-leflexitac) | Tactile gripper | SO-10X | ≈$44, tactile add-on |
 | <a href="#catalog-track-axis"><img src="media/track_axis.png" alt="avenhaus/SO-ARM100-Track-Axis" width="150"></a> | [avenhaus/SO-ARM100-Track-Axis](#catalog-track-axis) | Linear axis | SO-100 | Not listed |
-| <a href="#catalog-leslider"><img src="media/leslider.jpg" alt="pham-tuan-binh/leslider" width="150"></a> | [pham-tuan-binh/leslider](#catalog-leslider) | Linear axis | SO-101 | ≈$40, main slider hardware |
-| <a href="#catalog-so-frame"><img src="media/so-frame.jpg" alt="SO-Frame simulation render showing the SO-101 on its sliding rail" width="150"></a> | [SO-Frame](#catalog-so-frame) | Evaluation frame | SO-101 with LeSlider | ≈€208, enclosure extrusion only (excludes LeSlider) |
-| <a href="#catalog-so101-toolchanger"><img src="media/so101-toolchanger.png" alt="chaseab/so101-toolchanger" width="150"></a> | [chaseab/so101-toolchanger](#catalog-so101-toolchanger) | Tool changer + dock | SO-101 | Not listed |
+| <a href="#catalog-leslider"><img src="media/leslider.jpg" alt="pham-tuan-binh/leslider" title="Frame from the LeSlider demo by pham-tuan-binh · Apache-2.0" width="150"></a> | [pham-tuan-binh/leslider](#catalog-leslider) | Linear axis | SO-101 | ≈$40, main slider hardware |
+| <a href="#catalog-so-frame"><img src="media/so-frame.jpg" alt="SO-Frame simulation render showing the SO-101 on its sliding rail" title="Simulation render by LiveKit" width="150"></a> | [SO-Frame](#catalog-so-frame) | Evaluation frame | SO-101 with LeSlider | ≈€208, enclosure extrusion only (excludes LeSlider) |
+| <a href="#catalog-so101-toolchanger"><img src="media/so101-toolchanger.png" alt="chaseab/so101-toolchanger" title="Photo by Chase Bonfiglio · CC BY 4.0" width="150"></a> | [chaseab/so101-toolchanger](#catalog-so101-toolchanger) | Tool changer + dock | SO-101 | Not listed |
 | <a href="#catalog-so-arm-screwdriver"><img src="media/so-arm_screwdriver.png" alt="jackvial/assembler0" width="150"></a> | [jackvial/assembler0](#catalog-so-arm-screwdriver) | Screwdriver + camera mount | SO-101 | Not listed |
 | <a href="#catalog-koch-screwdriver-camera-mount"><img src="media/koch_screwdriver_camera_mount.png" alt="jackvial/koch_robotic_arm_screwdriver" width="150"></a> | [jackvial/koch_robotic_arm_screwdriver](#catalog-koch-screwdriver-camera-mount) | Screwdriver + camera mount | Koch arm | Not listed |
-| <a href="#catalog-open-arms-mini"><img src="media/open-arms-mini.jpg" alt="Open Arms Mini" width="150"></a> | [Open Arms Mini](#catalog-open-arms-mini) | 7-DOF leader arm + gripper | OpenArm teleoperation; Feetech STS3215 |
+| <a href="#catalog-open-arms-mini"><img src="media/open-arms-mini.jpg" alt="Open Arms Mini" title="Open Arms Mini photo by pkooij" width="150"></a> | [Open Arms Mini](#catalog-open-arms-mini) | 7-DOF leader arm + gripper | OpenArm teleoperation; Feetech STS3215 |
 | <a href="#catalog-cambot"><img src="media/cambot.png" alt="open-thought/cambot" width="150"></a> | [open-thought/cambot](#catalog-cambot) | Stereo camera arm (6 DOF) | ZED Mini camera | ≈€110, camera excluded |
-| <a href="#catalog-lescan"><img src="media/lescan.jpg" alt="LeScan CAD render" width="150"></a> | [LeScan](#catalog-lescan) | Tilting camera wrist | SO-101 Follower | Not listed |
-| <a href="#catalog-encoder-leader-arm"><img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" width="150"></a> | [Matheshwaranpitchai/open-source-leader-arm](#catalog-encoder-leader-arm) | Encoder-based leader arm (5 DOF + grip control) | SO-10X | ₹2,619 (≈$27), listed hardware; printing excluded |
+| <a href="#catalog-lescan"><img src="media/lescan.jpg" alt="LeScan CAD render" title="CAD render by OctaveKNG" width="150"></a> | [LeScan](#catalog-lescan) | Tilting camera wrist | SO-101 Follower | Not listed |
+| <a href="#catalog-encoder-leader-arm"><img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" title="Frame from the open-source-leader-arm demo by Matheshwaranpitchai" width="150"></a> | [Matheshwaranpitchai/open-source-leader-arm](#catalog-encoder-leader-arm) | Encoder-based leader arm (5 DOF + grip control) | SO-10X | ₹2,619 (≈$27), listed hardware; printing excluded |
 | <a href="#catalog-finger-tracker"><img src="media/finger_tracker.png" alt="max-titov/finger-tracker" width="150"></a> | [max-titov/finger-tracker](#catalog-finger-tracker) | Hand tracking | HOPEJr hands | Not listed |
-| <a href="#catalog-usb-foot-pedal"><img src="media/usb-foot-pedal.jpg" alt="FS2020 three-pedal USB foot switch" width="150"></a> | [USB foot switch FS2020](#catalog-usb-foot-pedal) | Hands-free episode control | LeRobot recording; Flash ALOHA | ≈$37.50 per unit on Amazon |
+| <a href="#catalog-usb-foot-pedal"><img src="media/usb-foot-pedal.jpg" alt="FS2020 three-pedal USB foot switch" title="FS2020 product photo" width="150"></a> | [USB foot switch FS2020](#catalog-usb-foot-pedal) | Hands-free episode control | LeRobot recording; Flash ALOHA | ≈$37.50 per unit on Amazon |
 | <a href="#catalog-task-kit"><img src="media/task_kit.png" alt="cgreer/robot-task-kit" width="150"></a> | [cgreer/robot-task-kit](#catalog-task-kit) | Manipulation task objects | Robot arm practice | Not listed |
 | <a href="#catalog-huggingface-rectangular-prism"><img src="media/huggingface_rectangular_prism.jpg" alt="Hugging Face rectangular prism" width="150"></a> | [Hugging Face rectangular prism](#catalog-huggingface-rectangular-prism) | Manipulation task object | Robot arm practice | Not listed |
 | <a href="#catalog-silicone-rubber"><img src="media/silicone_rubber.png" alt="Self-Fusing Silicone Rubber" width="150"></a> | [Self-Fusing Silicone Rubber](#catalog-silicone-rubber) | Gripper friction material | Gripper tips | Not listed |
@@ -164,11 +165,9 @@ Both **assembled** and **non-assembled** kits are available, depending on the su
 
 3D-printable leader-follower arm with **5 DOF plus an 85 mm parallel gripper** and wrist camera. The repository includes STEP/STL files, 3MF printing projects, assembly instructions, and a URDF/Xacro follower model.
 
-<img src="https://raw.githubusercontent.com/roboninecom/SO-ARM-102/a62866a6d65efa4be7fd421e318ce8e649ac806a/assets/images/photos/so-arm-102-live.jpg" alt="Robonine SO-ARM 102 follower arm" width="500">
+<img src="https://raw.githubusercontent.com/roboninecom/SO-ARM-102/a62866a6d65efa4be7fd421e318ce8e649ac806a/assets/images/photos/so-arm-102-live.jpg" alt="Robonine SO-ARM 102 follower arm" title="Photo by Robonine · CC BY 4.0" width="500">
 
 [Watch the hardware preview video (21.5 s, 1280 × 720)](https://github.com/roboninecom/SO-ARM-102/blob/a62866a6d65efa4be7fd421e318ce8e649ac806a/assets/video/so-arm-102-preview.mp4).
-
-_Photo: Robonine, [SO-ARM 102 project](https://github.com/roboninecom/SO-ARM-102), [CC BY 4.0](https://github.com/roboninecom/SO-ARM-102/blob/a62866a6d65efa4be7fd421e318ce8e649ac806a/DOCS-LICENSE.txt). Original image: 1600 × 900 px._
 
 **Reach and payload:** **48.3 cm horizontal radius**, calculated from the model to the gripper tip; the project lists a **300 g rated payload**. Its published load/temperature test used six STS3250 servos, differing from the mixed-servo BOM below. See the [specifications and test conditions](https://github.com/roboninecom/SO-ARM-102/blob/main/docs/specifications.md).
 
@@ -188,7 +187,7 @@ Hardware designs: [CERN-OHL-P-2.0](https://github.com/roboninecom/SO-ARM-102/blo
 
 3D-printable leader-follower arm with **6 DOF plus gripper**, adding wrist yaw compared with SO-100/SO-101. The repository includes STL/STEP files, [assembly instructions](https://github.com/liyiteng/AM-ARM/blob/main/am-arm200/hardware_assembly.md), and a wrist camera mount; a gripper opening dimension is not specified in the linked guide.
 
-<img src="media/am-arm200.jpg" alt="AM-ARM200 printed follower arm" width="500">
+<img src="media/am-arm200.jpg" alt="AM-ARM200 printed follower arm" title="Banner by Li Yiteng and Wu Zhiyong · Apache-2.0" width="500">
 
 **Reach and payload:** the project advertises **52 cm reach and 1 kg payload**, without specifying the reach measurement reference or the payload test reach, pose, or duration.
 
@@ -197,8 +196,6 @@ Hardware designs: [CERN-OHL-P-2.0](https://github.com/roboninecom/SO-ARM-102/blo
 **LeRobot:** the documented [lerobot_alohamini fork workflow](https://github.com/liyiteng/lerobot_alohamini/blob/main/docs/alohamini/am-arm200.md) uses AM-ARM200-specific leader/follower profiles for calibration, teleoperation, recording, and training. The [project README](https://github.com/liyiteng/AM-ARM) also provides upstream patch instructions for STS3095 support and the extra joint.
 
 **Price:** approximately **$243 follower / $144 leader / $388 per pair** in priced parts ([project BOM](https://github.com/liyiteng/AM-ARM/blob/main/am-arm200/bom.md)), excluding unpriced fasteners/inserts, printing, optional cameras, shipping, and taxes. These are published DIY estimates, not a complete kit price.
-
-_Image: Li Yiteng and Wu Zhiyong's [AM-ARM200 banner](https://github.com/liyiteng/AM-ARM/blob/main/am-arm200/media/am-arm200-banner.png), cropped and resized under [Apache-2.0](media/am-arm200.LICENSE.txt)._
 
 ---
 
@@ -244,9 +241,7 @@ For wrist cameras, haptic sensors, and other modules, see [SO-ARM100 Accessories
 
 This SO-101 variant adds a powered elbow-roll joint using one additional Feetech servo. The project supplies printable parts and matching LeRobot leader/follower plugins for the extra joint.
 
-<img src="media/so101-6dof.jpg" width="500">
-
-_Image: [project's 6-DoF render](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/stl_files/so101_6dof/SO101_dof6_assembled_mod.png) (Apache-2.0 license)._
+<img src="media/so101-6dof.jpg" alt="6-DoF SO-101 arm with its elbow folded and gripper open" title="6-DoF render by rabhishek100 · Apache-2.0" width="500">
 
 ---
 
@@ -256,9 +251,7 @@ _Image: [project's 6-DoF render](https://github.com/rabhishek100/so101-6dof-and-
 
 Printable SO-101 variant with upper-arm and forearm links lengthened by **50 mm each** (100 mm more combined link length). It uses the standard SO-101 LeRobot configuration.
 
-<img src="media/so101-extended.jpg" width="500">
-
-_Image: [project's extended-arm render](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/stl_files/so101_extended/S101_extended_assembled_mod.png) (Apache-2.0 license)._
+<img src="media/so101-extended.jpg" alt="SO-101 with extended upper arm and forearm reaching upwards" title="Extended-arm render by rabhishek100 · Apache-2.0" width="500">
 
 ---
 
@@ -320,9 +313,7 @@ The [project README](https://github.com/nomorewzx/PingTi-Arm) estimates **~$390 
 
 A 6+1-DOF tabletop arm series with 420 mm of reach and [LeRobot integration](https://github.com/servodevelop/Star-Arm-102/tree/main/lerobot) for teleoperation and demonstration recording. The 102-LD moves freely by hand, the 102-HD holds its pose, and the 102-FL follower is rated for 500 g at 70% of full reach.
 
-<img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/06/102-hd-main-image-01.webp" alt="Star Arm 102-HD" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/07/102-fl-main-image-01-800x800.webp" alt="Star Arm 102-FL" width="165">
-
-_Product photos from [Fashion Star](https://fashionstar.com.hk/robot-arm/star-arm-102/). From left to right, 102-LD, 102-HD, and 102-FL._
+<img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/04/102-ld-main-image-01-800x800.webp" alt="Star Arm 102-LD" title="Star Arm 102-LD photo by Fashion Star" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/06/102-hd-main-image-01.webp" alt="Star Arm 102-HD" title="Star Arm 102-HD photo by Fashion Star" width="165"> <img src="https://fashionstar.com.hk/store/wp-content/uploads/2026/07/102-fl-main-image-01-800x800.webp" alt="Star Arm 102-FL" title="Star Arm 102-FL photo by Fashion Star" width="165">
 
 | Model | Role | Fashion Star UART servos | DIY kit | Assembled |
 | --- | --- | --- | --- | --- |
@@ -402,13 +393,11 @@ Prices: [ROBOTIS motor kit](https://en.robotis.com/shop_en/item.php?it_id=905-00
 
 AIRA is a 3D-printable robotic arm with six arm joints and a gripper. Its follower uses Damiao CAN bus motors, while the teleoperation leader uses Dynamixel XL330 servos. The LeRobot plugin supports teleoperation and demonstration recording; the authors mark it as early access. See the [assembly guide](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/hardware/ASSEMBLY.md) and [bill of materials](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/hardware/BOM.md).
 
-<img src="media/nextis-aira-3d.jpg" width="500">
+<img src="media/nextis-aira-3d.jpg" alt="Nextis-AIRA-3D arm and gripper mounted on a workbench" title="Frame from the Nextis-AIRA-3D demo by robertorobotics · Apache-2.0" width="500">
 
 #### Price:
 
 The [project BOM](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/hardware/BOM.md#cost-summary) estimates **~$1,850 for leader + follower parts**, including filament and screws but excluding the optional camera, shipping, and import duties. Follower-only parts are ~$1,650; the full pair including shipping and duties is estimated at ~$2,200–$2,750 (early-2026 project estimates).
-
-_Image: cropped frame from the [AIRA demo video](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/media/aira_demo.mp4), shared by the [Apache 2.0 licensed project](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/LICENSE)._
 
 ---
 
@@ -418,7 +407,7 @@ _Image: cropped frame from the [AIRA demo video](https://github.com/robertorobot
 
 Metal-and-3D-printed robot arm with **6 DOF plus a parallel gripper**, available assembled or as a kit. The **B601-DM** uses Damiao motors (24 V), with a published 1.5 kg payload and 767 mm maximum reach; the **B601-RS** uses RobStride motors (48 V), with 2.5 kg payload and 754 mm maximum reach. Seeed recommends working within 70% of reach; these payloads should not be assumed at full extension. See the [DM load tests](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/hardware/reBot_B601_DM/performance_testing/Performance_Testing.md).
 
-<img src="media/rebot-b601-dm.png" alt="Seeed reBot B601-DM" width="250"> <img src="media/rebot-b601-rs.webp" alt="Seeed reBot B601-RS" width="250">
+<img src="media/rebot-b601-dm.png" alt="Seeed reBot B601-DM" title="B601-DM render by Seeed Studio · CERN-OHL-W-2.0" width="250"> <img src="media/rebot-b601-rs.webp" alt="Seeed reBot B601-RS" title="B601-RS render by Seeed Studio · CERN-OHL-W-2.0" width="250">
 
 **LeRobot:** [upstream support](https://github.com/huggingface/lerobot/blob/main/docs/source/rebot_b601.mdx) covers both motor variants, calibration, teleoperation, and recording, including bimanual setups. The optional Star Arm 102-LD (reBot Arm 102) leader supports teleoperation.
 
@@ -433,8 +422,6 @@ Power supply, clamps, leader, cameras, and computer are extra for these arm-only
 
 **Optional leader:** [Star Arm 102-LD](#catalog-star-arm-102) costs **$199 assembled / $159 DIY**, or [**$200 from Seeed**](https://www.seeedstudio.com/Star-Arm-102-p-6765.html); its 12 V power adapter is extra. To build it, see the [BOM and CAD/print files](https://github.com/servodevelop/Star-Arm-102/tree/main/hardware/102-ld) and [assembly guide](https://github.com/servodevelop/Star-Arm-102/blob/main/docs/diy-assembly/README.md). These files are public, but the leader's [hardware license is not yet established](https://github.com/servodevelop/Star-Arm-102/blob/main/LICENSE.md).
 
-_Images: Seeed Studio's [DM](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/v1.1.png) and [RS](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/RS5_56.webp) hardware renders, reproduced unchanged from the [CERN-OHL-W-2.0 licensed project](media/rebot-b601.LICENSE.txt)._
-
 ---
 
 <a id="bi-manual-arms"></a>
@@ -447,7 +434,7 @@ _Images: Seeed Studio's [DM](https://github.com/Seeed-Projects/reBot-DevArm/blob
 
 OpenArm is an open-source bimanual robot with two 7-DOF arms, backdrivable Damiao motors, CAN-FD control, and parallel grippers. [LeRobot supports OpenArm follower and leader arms](https://github.com/huggingface/lerobot/blob/main/docs/source/openarm.mdx), including bimanual teleoperation. See the [hardware documentation](https://docs.openarm.dev/hardware/openarm-2.0/general) for the CAD files, bill of materials, and assembly requirements.
 
-<img src="media/openarm-2.0.jpg" alt="OpenArm 2.0 bimanual robot" width="500">
+<img src="media/openarm-2.0.jpg" alt="OpenArm 2.0 bimanual robot" title="OpenArm 2.0 graphic by Enactic · Apache-2.0" width="500">
 
 #### Estimated price
 
@@ -463,8 +450,6 @@ OpenArm is an open-source bimanual robot with two 7-DOF arms, backdrivable Damia
 | [Anvil Robotics](https://shop.anvil.bot/collections/all) | $5,600, V2 full devkit | Worldwide |
 
 The [project-maintained manufacturer list](https://docs.openarm.dev/purchase/) includes further sellers and distinguishes evaluated partners from other manufacturers. Prices above are indicative vendor listings; check configuration and availability before ordering.
-
-_Image: [OpenArm 2.0 project graphic](https://github.com/enactic/openarm/blob/main/website/static/img/hardware/openarm-2.0/general/openarm-2.0.png), resized and padded to the catalog format; source repository [Apache 2.0 license](https://github.com/enactic/openarm/blob/main/LICENSE)._
 
 ---
 
@@ -486,9 +471,7 @@ SO-101-derived bimanual robot with two 7 DOF arms and grippers. The project prov
 
 The [project's approximate **$637** price](https://momoi.org/?p=583) is a project estimate for two leaders and two followers: its [parts list](https://github.com/momoiorg-repository/dual_scorpion#parts-for-dual-scorpion-leader-and-follower) specifies two leader arms and two follower arms (32 servos in total). The published BOM focuses on motors, controller boards, and frame parts; cameras and other unpriced build items are extra.
 
-<img src="media/dual-scorpion.jpg" width="500">
-
-_Images: screenshots from the [Dual Scorpion project video](https://www.youtube.com/watch?v=a1u_bPGSeXs)._
+<img src="media/dual-scorpion.jpg" alt="Physical and simulated Dual Scorpion arms side by side" title="Screenshots from the Dual Scorpion project video" width="500">
 
 ---
 
@@ -618,6 +601,25 @@ Mobile version of the SO-ARM100 with two arms.
 
 The [project hardware BOM](https://github.com/timqian/bambot/blob/main/hardware/README.md) prices the robot-side parts at ~$300; some cables are unpriced. Leader-arm hardware, a power bank, computer/camera setup, and printing are extra.
 
+---
+
+<a id="catalog-openamrobot"></a>
+
+### [OpenAMRobot 2.0](https://github.com/openAMRobot)
+
+OpenAMRobot mounts two 7-DOF [OpenArm 2.0](#catalog-openarm) arms on a 350 mm lift. The arms use [Damiao motors](https://docs.openarm.dev/hardware/openarm-2.0/motor/) and the wheeled base uses two ZLTECH hub motors.
+
+<img src="media/openamrobot-2.0.jpg" alt="Front and rear views of OpenAMRobot 2.0 showing the arms, lift and mobile base" title="Renders © 2021–2026 OpenAMRobot (Botshare LTD) and contributors · CC BY 4.0" width="500">
+
+| DIY kit | List price |
+| --- | ---: |
+| Base, lift and two OpenArm 2.0 arms | €15,100 |
+| Base and lift for your own OpenArm 2.0 arms | €7,915 |
+
+Both kits are available for [**pre-order**](https://botshare.ai/openamrobot). Prices exclude the battery, VAT and shipping.
+
+OpenAMRobot [licenses](https://github.com/openAMRobot/openamrobot-docs/blob/main/LICENSING.md) its hardware under CERN-OHL-P-2.0, software under MIT and documentation under CC BY 4.0.
+
 ## Legged and humanoid robots
 
 Open Duck Mini and Microduck are linked to the Hugging Face robotics community through their creators and offer a hands-on way to explore locomotion RL, although neither has native LeRobot support yet.
@@ -648,9 +650,7 @@ The official Microduck is a 25 cm biped with 15 motors, a camera, LiDAR and a gr
 
 Microduck currently uses its own SDK and training stack. [LeRobot lists Microduck support on its roadmap](https://github.com/huggingface/lerobot/issues/3832), but it is not yet among the [documented LeRobot robot implementations](https://github.com/huggingface/lerobot/blob/main/docs/source/api/robots.mdx); direct LeRobot recording, teleoperation and policy deployment should not be assumed to work out of the box.
 
-<img src="media/microduck.jpg" alt="One full-body Pollen Robotics Microduck on a playroom rug" width="500">
-
-_Photo: Pollen Robotics, [Microduck press kit](https://pollen-robotics.com/microduck/press-kit/) ([original JPG](https://pollen-robotics.com/assets/microduck/press/photos/microduck-playroom.jpg)); cropped with blurred side fill for this catalog._
+<img src="media/microduck.jpg" alt="One full-body Pollen Robotics Microduck on a playroom rug" title="Photo by Pollen Robotics" width="500">
 
 **Price:** $399 introductory pre-order for the complete robot, before taxes and shipping ([Pollen Robotics press kit](https://pollen-robotics.com/microduck/press-kit/)).
 
@@ -678,9 +678,7 @@ A project for a full body robot—currently featuring the torso and arms.
 
 LeLamp is a 3D-printable, five-axis desk robot inspired by [Apple’s ELEGNT prototype](https://machinelearning.apple.com/research/elegnt-expressive-functional-movement). It combines articulated motion with programmable LEDs and audio. The [LeLamp runtime](https://github.com/humancomputerlab/lelamp_runtime) uses LeRobot for Feetech motor control and provides its own motion recording and replay tools.
 
-<img src="media/lelamp.jpg" alt="Blue LeLamp prototype with five articulated joints" width="500">
-
-_Photo by Human Computer Lab. [Original photo](https://github.com/humancomputerlab/LeLamp/blob/4a0ef2c7fedc1ddf8a1d48dc1dedb184938f2dac/docs/assets/images/README/lelamp_irl.jpg), resized and padded on 2026-12-01 under [GPL-3.0](media/lelamp.LICENSE)._
+<img src="media/lelamp.jpg" alt="Blue LeLamp prototype with five articulated joints" title="Photo by Human Computer Lab · GPL-3.0" width="500">
 
 - **Build.** Five Feetech STS3215 servos, a serial servo driver, a Raspberry Pi 4, a ReSpeaker HAT, a speaker, a WS2812B LED matrix, and [3D-printed parts](https://github.com/humancomputerlab/LeLamp/tree/master/3D). Assembly requires soldering and M2/M3 hardware. The [build guide](https://github.com/humancomputerlab/LeLamp/blob/master/docs/0.%20Prerequisites.md) estimates 8–12 hours.
 - **Price.** The [project BOM](https://docs.google.com/spreadsheets/d/1C50qqSxJjCHEnh6j_Dcfx8JzyLlGobKSOYA0ePJUDVk/edit?gid=1580017414) estimates **US$310.64** for one DIY lamp, including US$30 for printed parts. A Pi Camera, tools, shipping, and taxes are outside that estimate.
@@ -700,9 +698,7 @@ Modular, 3D-printable gripper for the SO-101 with interchangeable jaws. It repla
 
 **Estimated additional cost: about $90–$100** for the gripper hardware (not the SO-101). As a buying-quantity example, [two 150 mm MGN7C rails](https://www.robotdigg.com/skim/index/page/20) are $26, a [10-pack of 12 × 18 × 4 mm bearings](https://vxb.com/products/6701-2rs-12x18x4-sealed-bearing-pack-of-10) is $29.99, a [10-pack of 3 × 10 × 4 mm bearings](https://vxb.com/products/623-2rs-3x10x4-sealed-miniature-bearing-pack-of-10) is $29.99, and [6 mm GT2 belt](https://www.robotdigg.com/product/10/Open-Ended-6mm-Width-GT2-Belt) starts at $1.80/m. Allow a few dollars more for screws and nuts; printing material, shipping, and taxes are excluded. The [project BOM](https://github.com/XiujinLiu/Grip4SO101#recommended-materials) requires only five and four bearings respectively, so buying packs leaves spares. Prices are indicative, not a published project price.
 
-<img src="media/grip4so101.jpg" width="500">
-
-_Image source: [Grip4SO101 project](https://github.com/XiujinLiu/Grip4SO101/blob/main/img/gripper_line.jpg) (MIT license)._
+<img src="media/grip4so101.jpg" alt="Line drawing of the Grip4SO101 gripper with two tapered fingers" title="Gripper illustration by Xiujin Liu · MIT" width="500">
 
 ---
 
@@ -714,9 +710,7 @@ A 3D-printable vacuum end effector for the SO-101. It reuses the stock gripper s
 
 The mount was designed around one [PWM-controlled vacuum pump and suction cup assembly](https://pl.aliexpress.com/item/1005006885601348.html). Different pump or cup variants may require changes to the printed parts. [Pricearchive](https://www.pricearchive.org/aliexpress.com/item/1005006885601348) recorded **US$18.95** for the cheapest option on that listing on November 22, 2026. The project does not specify which option it used, so the exact pump-and-cup price is unverified.
 
-<img src="media/so-arm101-suction-mount.jpg" alt="SO-ARM101 suction cup and printed mount" width="500">
-
-_Image by [mnaskret](https://github.com/mnaskret/soArm101_suctionMount/blob/main/docs/images/IMG_1895.JPEG), cropped and resized under the [Apache 2.0 license](media/so-arm101-suction-mount.LICENSE.txt)._
+<img src="media/so-arm101-suction-mount.jpg" alt="SO-ARM101 suction cup and printed mount" title="Image by mnaskret · Apache-2.0" width="500">
 
 ---
 
@@ -781,9 +775,7 @@ Made by the same team behind ElRobot, this parallel gripper with a camera holder
 
 The [project estimates under $20](https://github.com/FrederikHasecke/paraflex-gripper#bill-of-materials) for the printed parts and M3 hardware, assuming you already have the SO-101 and its servo.
 
-<img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper mounted on an SO-101 with its red Fin Ray fingers open" width="500">
-
-_Image adapted from the [ParaFlex demo](https://github.com/FrederikHasecke/paraflex-gripper/blob/1ab50db74763c2b00b6c58332df1f78316a91136/media/images/hero-demo.gif). Cropped and resized still, copyright 2026 ParaFlex Gripper contributors. [Apache License 2.0](media/paraflex-gripper.LICENSE.txt)._
+<img src="media/paraflex-gripper.jpg" alt="ParaFlex Gripper mounted on an SO-101 with its red Fin Ray fingers open" title="Demo still © 2026 ParaFlex Gripper contributors · Apache-2.0" width="500">
 
 ---
 
@@ -829,15 +821,13 @@ LeFlexiTac adds FlexiTac tactile sensing to the SO-ARM10X platform. It includes 
 
 LeFlexiTac reports significant gains on some contact-rich tasks: in-bag pen retrieval improved from 7/30 successful trials with vision-only ACT to 23/30 with tactile input, while peg-alignment and tube-insertion tasks also showed consistent improvements across the tested policy families.
 
-<img src="media/leflexitac.jpg" width="500">
+<img src="media/leflexitac.jpg" alt="LeFlexiTac gripper holding a glass tube by its cork" title="Image from the LeFlexiTac project" width="500">
 
 See the [LeFlexiTac documentation](https://tna001-ai.github.io/LeFlexiTac/docs.html) for the hardware setup and reproduction instructions. The [project website](https://tna001-ai.github.io/LeFlexiTac/index.html) includes demonstrations and results.
 
 #### Price:
 
 ~$44 for the tactile hardware add-on ([cost breakdown](https://docs.google.com/document/d/1bvz6AL7BUkhj4Dj7n9DFXTjnGIX4-ziN8-smiCKpVZU/edit?tab=t.0#heading=h.kk7d14qme9db)); the SO-ARM10X base setup is not included.
-
-_Image source: [LeFlexiTac project](https://tna001-ai.github.io/LeFlexiTac/assets/media/hero/leflexitac-cover.jpg)._
 
 <a id="track-axis"></a>
 
@@ -859,13 +849,11 @@ It provides an additional axis to the SO-ARM100 robot arm.
 
 LeSlider adds a motorized linear axis to the SO-101 arm using a 20 × 20 mm V-slot aluminum rail, a wheeled carriage, and one additional STS3215 servo. The project provides 3D-printable mounts and LeRobot plugins for teleoperation, dataset recording, and velocity or position control of the slider. See its [bill of materials and build guide](https://github.com/pham-tuan-binh/leslider#1-bill-of-materials).
 
-<img src="media/leslider.jpg" width="500">
+<img src="media/leslider.jpg" alt="Operator controlling an SO-101 arm on the LeSlider rail" title="Frame from the LeSlider demo by pham-tuan-binh · Apache-2.0" width="500">
 
 #### Price:
 
 Estimated ~$40 for the main slider hardware ([STS3215 servo](https://www.waveshare.com/product/st3215-servo.htm), [500 mm rail](https://www.crcibernetica.com/2020-v-slot-aluminum-extrusion-500mm/), and [wheeled carriage](https://www.zyltech.com/pre-assembled-gantry-carriage-kit-for-2020-v-groove-extrusion/)); fasteners and 3D-printed parts cost extra.
-
-_Image: cropped frame from the [project demo](https://github.com/pham-tuan-binh/leslider/blob/main/demo.gif), licensed under [Apache 2.0](https://github.com/pham-tuan-binh/leslider/blob/main/LICENSE)._
 
 ---
 
@@ -877,9 +865,7 @@ A benchtop evaluation frame for an SO-101 on a [LeSlider](#catalog-leslider) lin
 
 The enclosure extrusion is estimated at **€208**, excluding LeSlider and all other build costs.
 
-<img src="media/so-frame.jpg" alt="SO-Frame simulation render showing the SO-101 on its sliding rail" width="500">
-
-_Cropped and resized from [LiveKit’s simulation render](https://github.com/livekit-examples/so-frame/blob/907bc3182236acd0b815c633fabff25bf2dac138/simulation/assets/setup.png)._
+<img src="media/so-frame.jpg" alt="SO-Frame simulation render showing the SO-101 on its sliding rail" title="Simulation render by LiveKit" width="500">
 
 [Watch LiveKit’s physical rig demo](https://github.com/livekit-examples/so-frame/blob/main/assets/real.gif).
 
@@ -893,15 +879,13 @@ Passive 3D printed tool changer for the SO-101 follower arm. It has a master on 
 
 Two gripper tools have been made for it so far: GT1, the first gripper, and FR1, a fin-ray gripper with printed TPU fingers that bend around whatever it grabs, which sits in its own dock. Every tool uses the same 3 part coupler, so making a new tool is mostly designing the tool body on top of that coupler (the coupler CAD is in the repo as build123d code). On Nov 2 the arm ran 100 scripted pick and put-back cycles with one tool: 100/100.
 
-<img src="media/so101-toolchanger.png" width="500">
+<img src="media/so101-toolchanger.png" alt="SO-101 arm attached to the FR1 fin-ray gripper in its dock" title="Photo by Chase Bonfiglio · CC BY 4.0" width="500">
 
 #### Price:
 
 No full build cost listed. [BOM.csv](https://github.com/chaseab/so101-toolchanger/blob/main/docs/BOM.csv) has pack prices for some of the bought parts, and the SO-101 arm itself isn't included.
 
 Hardware designs: CERN-OHL-W-2.0. Code: GPL-3.0-or-later. Docs and data: CC BY 4.0.
-
-_Image: photo by Chase Bonfiglio of the FR1 fin-ray gripper in the dock with the arm attached ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))._
 
 ---
 
@@ -979,13 +963,11 @@ Alternative to silicone rubber for increasing friction. You can add screws to av
 
 3D-printable, Feetech-based leader arm with 7 DOF plus a gripper. Supported by LeRobot as `openarm_mini` and used to teleoperate bimanual OpenArm robots in [Hugging Face’s shirt-folding project](https://lerobot-robot-folding.hf.space/).
 
-<img src="media/open-arms-mini.jpg" alt="Open Arms Mini leader arm with wrist strap" width="500">
+<img src="media/open-arms-mini.jpg" alt="Open Arms Mini leader arm with wrist strap" title="Open Arms Mini photo by pkooij" width="500">
 
 **Price:** approximately €150 per leader arm / €300 per pair, excluding filament and screws.
 
 See the [BOM and build instructions](https://github.com/pkooij/open-arms-mini#bill-of-materials).
-
-_Photo: [pkooij/Open Arms Mini](https://github.com/pkooij/open-arms-mini/blob/main/images/openarm-mini2.jpg), resized and padded._
 
 ---
 
@@ -1011,11 +993,9 @@ _Photo: [pkooij/Open Arms Mini](https://github.com/pkooij/open-arms-mini/blob/ma
 
 LeScan replaces the SO-101 Follower’s gripper with two 3D-printed parts that let the gripper servo tilt a 32 × 32 mm USB camera for 3D object reconstruction.
 
-<img src="media/lescan.jpg" alt="CAD render of the LeScan camera holder and wrist adapter" width="500">
+<img src="media/lescan.jpg" alt="CAD render of the LeScan camera holder and wrist adapter" title="CAD render by OctaveKNG" width="500">
 
 **Price:** Not listed. With an existing arm and camera, you need [two prints](https://github.com/OctaveKNG/LeScan#two-parts-to-print), four M2 × 12 screws, four M2 nuts, four insulating spacers and a cable tie.
-
-_CAD render by [OctaveKNG/LeScan](https://github.com/OctaveKNG/LeScan/blob/84b5b0b6c4dc249fb6e896ffdeb368ea85e6db4f/docs/neutre.jpg), cropped, resized and padded._
 
 ---
 
@@ -1027,11 +1007,9 @@ _CAD render by [OctaveKNG/LeScan](https://github.com/OctaveKNG/LeScan/blob/84b5b
 
 A 3D-printed, six-joint leader arm with AS5600 encoders, an ESP32, and a LeRobot teleoperator plugin. Compatible with SO-10X.
 
-<img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" width="500">
+<img src="media/encoder-leader-arm.jpg" alt="Encoder leader arm teleoperating a simulated SO-ARM" title="Frame from the open-source-leader-arm demo by Matheshwaranpitchai" width="500">
 
 The [project BOM](https://github.com/Matheshwaranpitchai/open-source-leader-arm#bill-of-materials) lists **₹2,619 (about $27.45 USD)** in hardware, excluding 3D-printed parts, shipping, and taxes. CAD files, firmware, and assembly instructions are included.
-
-_Image: frame from the [project demo video](https://github.com/user-attachments/assets/977a0b56-c7d2-4a90-b86a-445dd3963871)._
 
 ---
 
@@ -1050,9 +1028,7 @@ Hardware that attaches to the back of your hand and fingertips that tracks 16 de
 
 ### USB foot switch FS2020
 
-<img src="media/usb-foot-pedal.jpg" alt="FS2020 three-pedal USB foot switch and cable" width="500">
-
-_[FS2020 product photo](https://m.media-amazon.com/images/I/512a3fZdrdL.jpg)._
+<img src="media/usb-foot-pedal.jpg" alt="FS2020 three-pedal USB foot switch and cable" title="FS2020 product photo" width="500">
 
 A programmable USB HID foot switch keeps both hands on the robot or leader arms while controlling demonstration recording. A three-pedal PCsensor switch has been demonstrated with the SO-101 and LeRobot; it behaves as a keyboard and requires no changes to the recorder.
 
@@ -1111,3 +1087,5 @@ Hardware in this family uses Dynamixel servo motors, which are considered more o
 ## Contributing
 
 Interested in contributing? Please take a moment to review our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
+
+[Image credits](media/CREDITS.md)
