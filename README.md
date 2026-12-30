@@ -61,6 +61,7 @@ Each row shows **one price** and **what it covers**. Arm prices use a leader + f
 | <a href="#catalog-alohamini"><img src="media/AlohaMini.png" alt="liyiteng/AlohaMini" width="150"></a> | [liyiteng/AlohaMini](#catalog-alohamini) | Mobile dual-arm (5 DOF each) | Feetech | ≈$600 | AlohaMini1 robot parts; leaders/printing extra |
 | <a href="#catalog-xlerobot"><img src="media/xlerobot.png" alt="Vector-Wangel/XLeRobot" width="150"></a> | [Vector-Wangel/XLeRobot](#catalog-xlerobot) | Mobile dual-arm (5 DOF each) | Feetech | ≈$660 | Robot parts; leaders/printing/laptop extra |
 | <a href="#catalog-bambot"><img src="media/bambot.png" alt="timqian/bambot" width="150"></a> | [timqian/bambot](#catalog-bambot) | Mobile dual-arm (5 DOF each) | Feetech | ≈$300 | Robot parts; leaders/power bank/compute/printing extra |
+| <a href="#catalog-openamrobot"><img src="media/openamrobot-2.0.jpg" alt="OpenAMRobot 2.0" width="150"></a> | [OpenAMRobot 2.0](#catalog-openamrobot) | Mobile dual-arm (7 DOF each) | Damiao + ZLTECH | €15,100 | DIY kit with base, lift and both arms (pre-order, battery extra) |
 | <a href="#catalog-open-duck-mini"><img src="media/open_duck_mini.png" alt="apirrone/Open_Duck_Mini" width="150"></a> | [apirrone/Open_Duck_Mini](#catalog-open-duck-mini) | Biped (LeRobot adapter needed) | Feetech family | ≈€398 | V2 base BOM; expression package extra |
 | <a href="#catalog-microduck"><img src="media/microduck.jpg" alt="Full-body Pollen Robotics Microduck" width="150"></a> | [Pollen Robotics Microduck](#catalog-microduck) | Biped (LeRobot support planned) | 15 motors | $399 | Complete robot; introductory pre-order |
 | <a href="#catalog-hopejr"><img src="media/hopejr.png" alt="TheRobotStudio/HOPEJr" width="150"></a> | [TheRobotStudio/HOPEJr](#catalog-hopejr) | Humanoid | Feetech family | Not listed | — |
@@ -617,6 +618,31 @@ Mobile version of the SO-ARM100 with two arms.
 | Total                     | ~ $300 | ~ €300 | ~ ￥2000 |
 
 The [project hardware BOM](https://github.com/timqian/bambot/blob/main/hardware/README.md) prices the robot-side parts at ~$300; some cables are unpriced. Leader-arm hardware, a power bank, computer/camera setup, and printing are extra.
+
+---
+
+<a id="catalog-openamrobot"></a>
+
+### [OpenAMRobot 2.0](https://github.com/openAMRobot)
+
+OpenAMRobot mounts two 7-DOF [OpenArm 2.0](#catalog-openarm) arms on a 350 mm lift. The arms use [Damiao motors](https://docs.openarm.dev/hardware/openarm-2.0/motor/) and the wheeled base uses two ZLTECH hub motors.
+
+<img src="media/openamrobot-2.0.jpg" alt="Front and rear views of OpenAMRobot 2.0 showing the arms, lift and mobile base" width="500">
+
+The [ROS 2 Jazzy stack](https://github.com/openAMRobot/openamr-upperbody-sw) uses Nav2 for navigation and MoveIt 2 for arm motion. [Release candidate 2](https://github.com/openAMRobot/openamrobot-docs/blob/main/docs/reference/openamrobot-2/digital-twin/rc2/release.md) covers software and simulation only. The team tested the model in Gazebo and MuJoCo and checked model import in Isaac Sim.
+
+The [project team](https://github.com/maximilienroberti/lerobotdepot/issues/97) reports converting recordings to the **LeRobot dataset format**. The rc.2 release includes no dataset or trained policy.
+
+| DIY kit | [List price](https://botshare.ai/openamrobot) |
+| --- | ---: |
+| Base, lift and two OpenArm 2.0 arms | €15,100 |
+| Base and lift for your own OpenArm 2.0 arms | €7,915 |
+
+Both kits are available for pre-order. Prices exclude the battery, VAT and shipping.
+
+OpenAMRobot [licenses](https://github.com/openAMRobot/openamrobot-docs/blob/main/LICENSING.md) its hardware under CERN-OHL-P-2.0, software under MIT and documentation under CC BY 4.0.
+
+_[Front](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-front-three-quarter.png) and [rear](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-rear-three-quarter.png) renders © 2021–2026 OpenAMRobot (Botshare LTD) and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resized and placed side by side._
 
 ## Legged and humanoid robots
 
