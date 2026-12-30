@@ -21,7 +21,7 @@ Welcome to **LeRobotDepot**. This repository lists open-source hardware, compone
 - [Linear axes and tools](#linear-axes-and-tools)
 - [Task objects and grip materials](#task-objects-and-grip-materials)
 - [Vision and teleoperation](#vision-and-teleoperation)
-- [Motor guide](#motor-guide) · [Contributing](#contributing) · [Image credits](#image-credits)
+- [Motor guide](#motor-guide) · [Contributing](#contributing)
 
 ## Catalog index
 
@@ -1088,30 +1088,4 @@ Hardware in this family uses Dynamixel servo motors, which are considered more o
 
 Interested in contributing? Please take a moment to review our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
 
-## Image credits
-
-| Project | Image source and license |
-| --- | --- |
-| [Robonine SO-ARM 102](#catalog-so-arm102) | Robonine, [SO-ARM 102 project](https://github.com/roboninecom/SO-ARM-102). Original photo (1600 × 900 px), [CC BY 4.0](https://github.com/roboninecom/SO-ARM-102/blob/a62866a6d65efa4be7fd421e318ce8e649ac806a/DOCS-LICENSE.txt). |
-| [AM-ARM200](#catalog-am-arm200) | [Banner](https://github.com/liyiteng/AM-ARM/blob/main/am-arm200/media/am-arm200-banner.png) by Li Yiteng and Wu Zhiyong, cropped and resized under [Apache-2.0](media/am-arm200.LICENSE.txt). |
-| [SO-101 6-DoF variant](#catalog-so101-6dof) | [6-DoF render](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/stl_files/so101_6dof/SO101_dof6_assembled_mod.png) by rabhishek100, [Apache-2.0](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/LICENSE). |
-| [SO-101 extended arm](#catalog-so101-extended) | [Extended-arm render](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/stl_files/so101_extended/S101_extended_assembled_mod.png) by rabhishek100, [Apache-2.0](https://github.com/rabhishek100/so101-6dof-and-extended-versions/blob/main/LICENSE). |
-| [Star Arm 102](#catalog-star-arm-102) | [Fashion Star product photos](https://fashionstar.com.hk/robot-arm/star-arm-102/) (102-LD, 102-HD and 102-FL from left to right). |
-| [Nextis-AIRA-3D](#catalog-nextis-aira-3d) | Cropped frame from the [AIRA demo video](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/media/aira_demo.mp4) by robertorobotics. The [project uses Apache-2.0](https://github.com/robertorobotics/Nextis-AIRA-3D/blob/main/LICENSE). |
-| [Seeed reBot B601](#catalog-seeed-rebot) | Seeed Studio’s [DM](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/v1.1.png) and [RS](https://github.com/Seeed-Projects/reBot-DevArm/blob/main/media/RS5_56.webp) renders, reproduced unchanged from the [CERN-OHL-W-2.0 project](media/rebot-b601.LICENSE.txt). |
-| [OpenArm 2.0](#catalog-openarm) | Enactic’s [OpenArm 2.0 graphic](https://github.com/enactic/openarm/blob/main/website/static/img/hardware/openarm-2.0/general/openarm-2.0.png), resized and padded. The [source repository uses Apache-2.0](https://github.com/enactic/openarm/blob/main/LICENSE). |
-| [Dual Scorpion](#catalog-dual-scorpion) | Screenshots from the [Dual Scorpion project video](https://www.youtube.com/watch?v=a1u_bPGSeXs). |
-| [OpenAMRobot 2.0](#catalog-openamrobot) | [Front](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-front-three-quarter.png) and [rear](https://github.com/openAMRobot/openamrobot-docs/blob/1d0cb43557b8e7a75f4c4971305313f61e151008/docs/assets/robot/openamrobot-2-rear-three-quarter.png) renders © 2021–2026 OpenAMRobot (Botshare LTD) and contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resized and placed side by side. |
-| [Microduck](#catalog-microduck) | Pollen Robotics, [Microduck press kit](https://pollen-robotics.com/microduck/press-kit/). The [original photo](https://pollen-robotics.com/assets/microduck/press/photos/microduck-playroom.jpg) was cropped with blurred side fill. |
-| [LeLamp](#catalog-lelamp) | [Photo](https://github.com/humancomputerlab/LeLamp/blob/4a0ef2c7fedc1ddf8a1d48dc1dedb184938f2dac/docs/assets/images/README/lelamp_irl.jpg) by Human Computer Lab, resized and padded on 2026-12-01 under [GPL-3.0](media/lelamp.LICENSE). |
-| [Grip4SO101](#catalog-grip4so101) | [Gripper illustration](https://github.com/XiujinLiu/Grip4SO101/blob/main/img/gripper_line.jpg) © 2025 Xiujin Liu, [MIT](https://github.com/XiujinLiu/Grip4SO101/blob/main/LICENSE). |
-| [SO-ARM101 Suction Mount](#catalog-so-arm101-suction-mount) | [Image by mnaskret](https://github.com/mnaskret/soArm101_suctionMount/blob/main/docs/images/IMG_1895.JPEG), cropped and resized under [Apache-2.0](media/so-arm101-suction-mount.LICENSE.txt). |
-| [ParaFlex Gripper](#catalog-paraflex-gripper) | Cropped and resized still from the [ParaFlex demo](https://github.com/FrederikHasecke/paraflex-gripper/blob/1ab50db74763c2b00b6c58332df1f78316a91136/media/images/hero-demo.gif) © 2026 ParaFlex Gripper contributors, [Apache-2.0](media/paraflex-gripper.LICENSE.txt). |
-| [LeFlexiTac](#catalog-leflexitac) | [LeFlexiTac project image](https://tna001-ai.github.io/LeFlexiTac/assets/media/hero/leflexitac-cover.jpg). |
-| [LeSlider](#catalog-leslider) | Cropped frame from the [LeSlider demo](https://github.com/pham-tuan-binh/leslider/blob/main/demo.gif) by pham-tuan-binh, [Apache-2.0](https://github.com/pham-tuan-binh/leslider/blob/main/LICENSE). |
-| [SO-Frame](#catalog-so-frame) | [LiveKit’s simulation render](https://github.com/livekit-examples/so-frame/blob/907bc3182236acd0b815c633fabff25bf2dac138/simulation/assets/setup.png), cropped and resized. |
-| [SO-101 tool changer](#catalog-so101-toolchanger) | Photo by Chase Bonfiglio of the docked FR1 fin-ray gripper with the arm attached, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
-| [Open Arms Mini](#catalog-open-arms-mini) | [Photo by pkooij](https://github.com/pkooij/open-arms-mini/blob/main/images/openarm-mini2.jpg), resized and padded. |
-| [LeScan](#catalog-lescan) | [CAD render by OctaveKNG](https://github.com/OctaveKNG/LeScan/blob/84b5b0b6c4dc249fb6e896ffdeb368ea85e6db4f/docs/neutre.jpg), cropped, resized and padded. |
-| [Encoder leader arm](#catalog-encoder-leader-arm) | Frame from [Matheshwaranpitchai’s project demo video](https://github.com/user-attachments/assets/977a0b56-c7d2-4a90-b86a-445dd3963871). |
-| [FS2020 USB foot switch](#catalog-usb-foot-pedal) | [FS2020 product photo](https://m.media-amazon.com/images/I/512a3fZdrdL.jpg). |
+[Image credits](media/CREDITS.md)
